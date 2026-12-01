@@ -1,38 +1,38 @@
 {
-  "monkeyResurrection": {
-    "implements": "combatEvent",
-    "script": "combat/pagodaMonkeyResurrection",
-    "patches": [],
-    "priority": 900,
-    "schema": {
-      "type": "object",
-      "properties": {},
-      "additionalProperties": false
-    },
-    "description": "{Self-Resurrection}\nRevives 0–20% of losses\nafter physical hits or\nsingle-target damage spells."
-  },
-  "monkeyNumericalSuperiority": {
-    "implements": "combatEvent",
-    "script": "combat/pagodaMonkeyNumericalSuperiority",
-    "patches": [],
-    "priority": 0,
-    "schema": {
-      "type": "object",
-      "properties": {},
-      "additionalProperties": false
-    },
-    "description": "{Numerical Superiority}\nOwn melee attack: +2\ndamage per creature\noutnumbering the target."
-  },
-  "monkeyDeflect": {
-    "implements": "combatEvent",
-    "script": "combat/pagodaMonkeyDeflect",
-    "patches": [],
-    "priority": 500,
-    "schema": {
-      "type": "object",
-      "properties": {},
-      "additionalProperties": false
-    },
-    "description": "{Deflect}\n25% chance to reduce\nphysical damage by ${val}%."
-  }
+	"monkeyResurrection" : {
+		"implements" : "combatEvent",
+		"script" : "combat/pagodaMonkeyResurrection",
+		"patches" : [],
+		"priority" : 900,
+		"schema" : {
+			"type" : "object",
+			"properties" : {},
+			"additionalProperties" : false
+		},
+		"description" : "{Self-Resurrection}\nRevives 0–20% of losses\nafter physical hits or\nsingle-target damage spells."
+	},
+	"monkeyNumericalSuperiority" : {
+		"implements" : "combatEvent",
+		"script" : "combat/pagodaMonkeyNumericalSuperiority",
+		"patches" : [],
+		"priority" : 0,
+		"schema" : {
+			"type" : "object",
+			"properties" : {},
+			"additionalProperties" : false
+		},
+		"description" : "{Numerical Superiority}\nOwn melee attack: +2\ndamage per creature\noutnumbering the target."
+	},
+	"monkeyDeflect" : {
+		"implements" : "combatEvent",
+		"script" : "combat/pagodaMonkeyDeflect",
+		"patches" : [],
+		"priority" : 500,
+		"schema" : {
+			"type" : "object",
+			"properties" : {},
+			"additionalProperties" : false
+		},
+		"description" : "{Deflect}\n25% chance to reduce\nphysical damage by ${val}%."
+	}
 }

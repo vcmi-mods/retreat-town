@@ -1,12 +1,12 @@
 {
-  "retreat-town:amFireDragon": {
-    "abilities": {
-      "canFly": {
-        "icon": "bonuses/e_fly_levitate.png"
-      },
-      "twohexattackbreath": {
-        "icon": "bonuses/e_breath_scarlet.png"
-      }
-    }
-  }
+	"retreat-town:amFireDragon" : {
+		"abilities" : {
+			"canFly" : {
+				"icon" : "bonuses/e_fly_levitate.png"
+			},
+			"twohexattackbreath" : {
+				"icon" : "bonuses/e_breath_scarlet.png"
+			}
+		}
+	}
 }

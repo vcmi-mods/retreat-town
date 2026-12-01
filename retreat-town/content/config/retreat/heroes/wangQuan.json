@@ -1,119 +1,119 @@
 {
-  "08wangQuan": {
-    "class": "vanguard",
-    "female": false,
-    "texts": {
-      "name": "Wang Quan",
-      "biography": "Wang Quan is a master of the sword and has a high position in the Taoist Alliance. Few have seen her using a sword.",
-      "specialty": {
-        "name": "War Machine Engineer",
-        "tooltip": "War Machine Engineer",
-        "description": "The Ballista, Ammo Cart, First Aid Tent and Catapult have 50% more health. At the start of each round, a surviving allied Ammo Cart repairs up to 20 HP on each other surviving war machine listed above. Destroyed machines are not restored. The Ballista casts expert Disrupting Ray before attacking."
-      }
-    },
-    "images": {
-      "specialtySmall": "retreat/heroes/wangQuan/spec-small",
-      "specialtyLarge": "retreat/heroes/wangQuan/spec-large",
-      "large": "retreat/heroes/wangQuan/HPL007PL",
-      "small": "retreat/heroes/wangQuan/HPS007PL"
-    },
-    "army": [
-      {
-        "creature": "amHuluLeaf",
-        "min": 10,
-        "max": 20
-      },
-      {
-        "creature": "ammoCart",
-        "min": 1,
-        "max": 1
-      },
-      {
-        "creature": "ballista",
-        "min": 1,
-        "max": 1
-      }
-    ],
-    "skills": [
-      {
-        "level": "basic",
-        "skill": "artillery"
-      },
-      {
-        "level": "basic",
-        "skill": "leadership"
-      }
-    ],
-    "specialty": {
-      "bonuses": {
-        "reinforcedMachines": {
-          "type": "STACK_HEALTH",
-          "val": 50,
-          "valueType": "PERCENT_TO_BASE",
-          "limiters": [
-            "anyOf",
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "core:ballista",
-              "includeUpgrades": false
-            },
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "core:ammoCart",
-              "includeUpgrades": false
-            },
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "core:firstAidTent",
-              "includeUpgrades": false
-            },
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "core:catapult",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "fieldRepair": {
-          "type": "COMBAT_EVENT_TRIGGER",
-          "subtype": "engineerRepair",
-          "val": 20,
-          "limiters": [
-            "anyOf",
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "core:ballista",
-              "includeUpgrades": false
-            },
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "core:firstAidTent",
-              "includeUpgrades": false
-            },
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "core:catapult",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "ballistaDefenceReduction": {
-          "type": "SPELL_BEFORE_ATTACK",
-          "val": 100,
-          "subtype": "disruptingRay",
-          "addInfo": [
-            3,
-            0
-          ],
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "ballista",
-              "includeUpgrades": false
-            }
-          ]
-        }
-      }
-    }
-  }
+	"08wangQuan" : {
+		"class" : "vanguard",
+		"female" : false,
+		"texts" : {
+			"name" : "Wang Quan",
+			"biography" : "Wang Quan is a master of the sword and has a high position in the Taoist Alliance. Few have seen her using a sword.",
+			"specialty" : {
+				"name" : "War Machine Engineer",
+				"tooltip" : "War Machine Engineer",
+				"description" : "The Ballista, Ammo Cart, First Aid Tent and Catapult have 50% more health. At the start of each round, a surviving allied Ammo Cart repairs up to 20 HP on each other surviving war machine listed above. Destroyed machines are not restored. The Ballista casts expert Disrupting Ray before attacking."
+			}
+		},
+		"images" : {
+			"specialtySmall" : "retreat/heroes/wangQuan/spec-small",
+			"specialtyLarge" : "retreat/heroes/wangQuan/spec-large",
+			"large" : "retreat/heroes/wangQuan/HPL007PL",
+			"small" : "retreat/heroes/wangQuan/HPS007PL"
+		},
+		"army" : [
+			{
+				"creature" : "amHuluLeaf",
+				"min" : 10,
+				"max" : 20
+			},
+			{
+				"creature" : "ammoCart",
+				"min" : 1,
+				"max" : 1
+			},
+			{
+				"creature" : "ballista",
+				"min" : 1,
+				"max" : 1
+			}
+		],
+		"skills" : [
+			{
+				"level" : "basic",
+				"skill" : "artillery"
+			},
+			{
+				"level" : "basic",
+				"skill" : "leadership"
+			}
+		],
+		"specialty" : {
+			"bonuses" : {
+				"reinforcedMachines" : {
+					"type" : "STACK_HEALTH",
+					"val" : 50,
+					"valueType" : "PERCENT_TO_BASE",
+					"limiters" : [
+						"anyOf",
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:ballista",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:ammoCart",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:firstAidTent",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:catapult",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"fieldRepair" : {
+					"type" : "COMBAT_EVENT_TRIGGER",
+					"subtype" : "engineerRepair",
+					"val" : 20,
+					"limiters" : [
+						"anyOf",
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:ballista",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:firstAidTent",
+							"includeUpgrades" : false
+						},
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:catapult",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"ballistaDefenceReduction" : {
+					"type" : "SPELL_BEFORE_ATTACK",
+					"val" : 100,
+					"subtype" : "disruptingRay",
+					"addInfo" : [
+						3,
+						0
+					],
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "ballista",
+							"includeUpgrades" : false
+						}
+					]
+				}
+			}
+		}
+	}
 }

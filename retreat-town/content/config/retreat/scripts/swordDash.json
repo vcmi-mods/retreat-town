@@ -1,14 +1,14 @@
 {
-  "swordDash": {
-    "implements": "combatEvent",
-    "script": "combat/pagodaSwordDash",
-    "patches": [],
-    "priority": 0,
-    "schema": {
-      "type": "object",
-      "properties": {},
-      "additionalProperties": false
-    },
-    "description": "{Sword Dash}\nStraight flight damages\nenemies passed over.\nOnce per action."
-  }
+	"swordDash" : {
+		"implements" : "combatEvent",
+		"script" : "combat/pagodaSwordDash",
+		"patches" : [],
+		"priority" : 0,
+		"schema" : {
+			"type" : "object",
+			"properties" : {},
+			"additionalProperties" : false
+		},
+		"description" : "{Sword Dash}\nStraight flight damages\nenemies passed over.\nOnce per action."
+	}
 }

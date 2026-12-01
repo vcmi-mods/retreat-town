@@ -1,18 +1,18 @@
 {
-  "h2-towns.warlock-town:h2medusa": {
-    "abilities": {
-      "pagodaSerpentineNature": {
-        "type": "retreat-town:serpentineNature",
-        "val": 1
-      }
-    }
-  },
-  "h2-towns.warlock-town:h2medusa2": {
-    "abilities": {
-      "pagodaSerpentineNature": {
-        "type": "retreat-town:serpentineNature",
-        "val": 1
-      }
-    }
-  }
+	"h2-towns.warlock-town:h2medusa" : {
+		"abilities" : {
+			"pagodaSerpentineNature" : {
+				"type" : "retreat-town:serpentineNature",
+				"val" : 1
+			}
+		}
+	},
+	"h2-towns.warlock-town:h2medusa2" : {
+		"abilities" : {
+			"pagodaSerpentineNature" : {
+				"type" : "retreat-town:serpentineNature",
+				"val" : 1
+			}
+		}
+	}
 }

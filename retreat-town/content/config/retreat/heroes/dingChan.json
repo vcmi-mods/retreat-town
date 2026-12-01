@@ -1,54 +1,54 @@
 {
-  "10dingChan": {
-    "class": "yingYanMaster",
-    "female": false,
-    "texts": {
-      "name": "Ding Chan",
-      "biography": "Before becoming a monk, Ding Chan was Meng Die's husband. One night, he received a heavenly revelation and soon realised his fate.",
-      "specialty": {
-        "name": "Dragon Master",
-        "tooltip": "Creature Bonus: Fire Dragons",
-        "description": "Increases the Attack and Defense of Fire Dragons, Jade Dragons and Ying Long by 5% of their base values for every seven full hero levels. Also grants these creatures +1 Speed."
-      }
-    },
-    "images": {
-      "specialtySmall": "retreat/heroes/dingChan/spec-small",
-      "specialtyLarge": "retreat/heroes/dingChan/spec-large",
-      "large": "retreat/heroes/dingChan/HPL001EL",
-      "small": "retreat/heroes/dingChan/HPS001EL"
-    },
-    "spellbook": [
-      "frostRing"
-    ],
-    "army": [
-      {
-        "creature": "amHuluLeaf",
-        "min": 15,
-        "max": 25
-      },
-      {
-        "creature": "amMonkey",
-        "min": 5,
-        "max": 7
-      },
-      {
-        "creature": "amCultivator",
-        "min": 3,
-        "max": 4
-      }
-    ],
-    "skills": [
-      {
-        "level": "basic",
-        "skill": "wisdom"
-      },
-      {
-        "level": "basic",
-        "skill": "waterMagic"
-      }
-    ],
-    "specialty": {
-      "creature": "amFireDragon"
-    }
-  }
+	"10dingChan" : {
+		"class" : "yingYanMaster",
+		"female" : false,
+		"texts" : {
+			"name" : "Ding Chan",
+			"biography" : "Before becoming a monk, Ding Chan was Meng Die's husband. One night, he received a heavenly revelation and soon realised his fate.",
+			"specialty" : {
+				"name" : "Dragon Master",
+				"tooltip" : "Creature Bonus: Fire Dragons",
+				"description" : "Increases the Attack and Defense of Fire Dragons, Jade Dragons and Ying Long by 5% of their base values for every seven full hero levels. Also grants these creatures +1 Speed."
+			}
+		},
+		"images" : {
+			"specialtySmall" : "retreat/heroes/dingChan/spec-small",
+			"specialtyLarge" : "retreat/heroes/dingChan/spec-large",
+			"large" : "retreat/heroes/dingChan/HPL001EL",
+			"small" : "retreat/heroes/dingChan/HPS001EL"
+		},
+		"spellbook" : [
+			"frostRing"
+		],
+		"army" : [
+			{
+				"creature" : "amHuluLeaf",
+				"min" : 15,
+				"max" : 25
+			},
+			{
+				"creature" : "amMonkey",
+				"min" : 5,
+				"max" : 7
+			},
+			{
+				"creature" : "amCultivator",
+				"min" : 3,
+				"max" : 4
+			}
+		],
+		"skills" : [
+			{
+				"level" : "basic",
+				"skill" : "wisdom"
+			},
+			{
+				"level" : "basic",
+				"skill" : "waterMagic"
+			}
+		],
+		"specialty" : {
+			"creature" : "amFireDragon"
+		}
+	}
 }

@@ -1,60 +1,62 @@
 {
-  "amMonkeyLeader": {
-    "name": {
-      "singular": "Monkey King",
-      "plural": "Monkey Kings"
-    },
-    "advMapAmount": {
-      "max": 20,
-      "min": 16
-    },
-    "faction": "retreat",
-    "aiValue": 265,
-    "attack": 7,
-    "cost": {
-      "gold": 180
-    },
-    "damage": {
-      "max": 5,
-      "min": 3
-    },
-    "defense": 7,
-    "fightValue": 250,
-    "graphics": {
-      "animation": "retreat/battle/CR222.def",
-      "animationTime": {
-        "attack": 1,
-        "idle": 10,
-        "walk": 1
-      },
-      "map": "retreat/map/AVW222.def",
-      "iconSmall": "retreat/iconsSmall/CPrS222.bmp",
-      "iconLarge": "retreat/iconsBig/CPrL222.bmp",
-      "timeBetweenFidgets": 1
-    },
-    "shots": 0,
-    "growth": 9,
-    "hitPoints": 18,
-    "level": 2,
-    "sound": {
-      "attack": "retreat/S201ATTK.wav",
-      "defend": "retreat/S201DFND.wav",
-      "killed": "retreat/S201KILL.wav",
-      "move": "retreat/S201MOVE.wav",
-      "wince": "retreat/S201WNCE.wav"
-    },
-    "speed": 7,
-    "abilities": {
-      "monkeyResurrection": {
-        "type": "COMBAT_EVENT_TRIGGER",
-        "subtype": "monkeyResurrection", "icon": "bonuses/pagodaMonkeyResurrection.png",
-        "val": 1
-      },
-      "monkeyNumericalSuperiority": {
-        "type": "COMBAT_EVENT_TRIGGER",
-        "subtype": "monkeyNumericalSuperiority", "icon": "bonuses/pagodaMonkeySuperiority.png",
-        "val": 1
-      }
-    }
-  }
+	"amMonkeyLeader" : {
+		"name" : {
+			"singular" : "Monkey King",
+			"plural" : "Monkey Kings"
+		},
+		"advMapAmount" : {
+			"max" : 20,
+			"min" : 16
+		},
+		"faction" : "retreat",
+		"aiValue" : 265,
+		"attack" : 7,
+		"cost" : {
+			"gold" : 180
+		},
+		"damage" : {
+			"max" : 5,
+			"min" : 3
+		},
+		"defense" : 7,
+		"fightValue" : 250,
+		"graphics" : {
+			"animation" : "retreat/battle/CR222.def",
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
+			},
+			"map" : "retreat/map/AVW222.def",
+			"iconSmall" : "retreat/iconsSmall/CPrS222.bmp",
+			"iconLarge" : "retreat/iconsBig/CPrL222.bmp",
+			"timeBetweenFidgets" : 1
+		},
+		"shots" : 0,
+		"growth" : 9,
+		"hitPoints" : 18,
+		"level" : 2,
+		"sound" : {
+			"attack" : "retreat/S201ATTK.wav",
+			"defend" : "retreat/S201DFND.wav",
+			"killed" : "retreat/S201KILL.wav",
+			"move" : "retreat/S201MOVE.wav",
+			"wince" : "retreat/S201WNCE.wav"
+		},
+		"speed" : 7,
+		"abilities" : {
+			"monkeyResurrection" : {
+				"type" : "COMBAT_EVENT_TRIGGER",
+				"subtype" : "monkeyResurrection",
+				"icon" : "bonuses/pagodaMonkeyResurrection.png",
+				"val" : 1
+			},
+			"monkeyNumericalSuperiority" : {
+				"type" : "COMBAT_EVENT_TRIGGER",
+				"subtype" : "monkeyNumericalSuperiority",
+				"icon" : "bonuses/pagodaMonkeySuperiority.png",
+				"val" : 1
+			}
+		}
+	}
 }

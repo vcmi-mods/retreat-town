@@ -1,22 +1,22 @@
 {
-  "retreat-town:03xiaoQing": {
-    "texts": {
-      "specialty": {
-        "name": "Ascension",
-        "tooltip": "Unique Spell: Ascension",
-        "description": "Xiao Qing can cast Ascension once per day for 15 spell points. It allows her to fly for the rest of the day without restoring movement points. Air Magic reduces the movement penalty."
-      }
-    },
-    "specialty": {
-      "bonuses": {
-        "ascension": {
-          "type": "SPELL",
-          "subtype": "retreat-town.ascension:ascension",
-          "val": 1
-        }
-      },
-      "secondary": null
-    },
-    "spellbook": []
-  }
+	"retreat-town:03xiaoQing" : {
+		"texts" : {
+			"specialty" : {
+				"name" : "Ascension",
+				"tooltip" : "Unique Spell: Ascension",
+				"description" : "Xiao Qing can cast Ascension once per day for 15 spell points. It allows her to fly for the rest of the day without restoring movement points. Air Magic reduces the movement penalty."
+			}
+		},
+		"specialty" : {
+			"bonuses" : {
+				"ascension" : {
+					"type" : "SPELL",
+					"subtype" : "retreat-town.ascension:ascension",
+					"val" : 1
+				}
+			},
+			"secondary" : null
+		},
+		"spellbook" : []
+	}
 }

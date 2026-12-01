@@ -1,14 +1,14 @@
 {
-  "butterflyDance": {
-    "implements": "combatEvent",
-    "script": "combat/pagodaButterflyDance",
-    "patches": [],
-    "priority": 1000,
-    "schema": {
-      "type": "object",
-      "properties": {},
-      "additionalProperties": false
-    },
-    "description": "{Butterfly Dance}\nMeng Die releases butterflies at the start of each round."
-  }
+	"butterflyDance" : {
+		"implements" : "combatEvent",
+		"script" : "combat/pagodaButterflyDance",
+		"patches" : [],
+		"priority" : 1000,
+		"schema" : {
+			"type" : "object",
+			"properties" : {},
+			"additionalProperties" : false
+		},
+		"description" : "{Butterfly Dance}\nMeng Die releases butterflies at the start of each round."
+	}
 }

@@ -1,10 +1,10 @@
 {
-  "hero.retreat-town.03xiaoQing.specialty.description": "Xiao Qing może raz dziennie rzucić Wniebowstąpienie za 15 punktów many. Pozwala jej latać do końca dnia bez odnawiania punktów ruchu. Magia Powietrza zmniejsza karę do ruchu.",
-  "hero.retreat-town.03xiaoQing.specialty.name": "Wniebowstąpienie",
-  "hero.retreat-town.03xiaoQing.specialty.tooltip": "Unikatowe zaklęcie: Wniebowstąpienie",
-  "spell.retreat-town.ascension.ascension.name": "Wniebowstąpienie",
-  "spell.retreat-town.ascension.ascension.description.none": "Pozwala latać do końca dnia. Kara do ruchu: 40%. Raz dziennie. Nie odnawia punktów ruchu.",
-  "spell.retreat-town.ascension.ascension.description.basic": "Pozwala latać do końca dnia. Kara do ruchu: 40%. Raz dziennie. Nie odnawia punktów ruchu.",
-  "spell.retreat-town.ascension.ascension.description.advanced": "Pozwala latać do końca dnia. Kara do ruchu: 20%. Raz dziennie. Nie odnawia punktów ruchu.",
-  "spell.retreat-town.ascension.ascension.description.expert": "Pozwala latać do końca dnia. Kara do ruchu: 0%. Raz dziennie. Nie odnawia punktów ruchu."
+	"hero.retreat-town.03xiaoQing.specialty.description" : "Xiao Qing może raz dziennie rzucić Wniebowstąpienie za 15 punktów many. Pozwala jej latać do końca dnia bez odnawiania punktów ruchu. Magia Powietrza zmniejsza karę do ruchu.",
+	"hero.retreat-town.03xiaoQing.specialty.name" : "Wniebowstąpienie",
+	"hero.retreat-town.03xiaoQing.specialty.tooltip" : "Unikatowe zaklęcie: Wniebowstąpienie",
+	"spell.retreat-town.ascension.ascension.name" : "Wniebowstąpienie",
+	"spell.retreat-town.ascension.ascension.description.none" : "Pozwala latać do końca dnia. Kara do ruchu: 40%. Raz dziennie. Nie odnawia punktów ruchu.",
+	"spell.retreat-town.ascension.ascension.description.basic" : "Pozwala latać do końca dnia. Kara do ruchu: 40%. Raz dziennie. Nie odnawia punktów ruchu.",
+	"spell.retreat-town.ascension.ascension.description.advanced" : "Pozwala latać do końca dnia. Kara do ruchu: 20%. Raz dziennie. Nie odnawia punktów ruchu.",
+	"spell.retreat-town.ascension.ascension.description.expert" : "Pozwala latać do końca dnia. Kara do ruchu: 0%. Raz dziennie. Nie odnawia punktów ruchu."
 }

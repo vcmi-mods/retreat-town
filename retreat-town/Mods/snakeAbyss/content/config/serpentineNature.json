@@ -1,18 +1,18 @@
 {
-  "abyss-town:abyssYuanTiWarrior": {
-    "abilities": {
-      "pagodaSerpentineNature": {
-        "type": "retreat-town:serpentineNature",
-        "val": 1
-      }
-    }
-  },
-  "abyss-town:abyssYuanTiLeader": {
-    "abilities": {
-      "pagodaSerpentineNature": {
-        "type": "retreat-town:serpentineNature",
-        "val": 1
-      }
-    }
-  }
+	"abyss-town:abyssYuanTiWarrior" : {
+		"abilities" : {
+			"pagodaSerpentineNature" : {
+				"type" : "retreat-town:serpentineNature",
+				"val" : 1
+			}
+		}
+	},
+	"abyss-town:abyssYuanTiLeader" : {
+		"abilities" : {
+			"pagodaSerpentineNature" : {
+				"type" : "retreat-town:serpentineNature",
+				"val" : 1
+			}
+		}
+	}
 }

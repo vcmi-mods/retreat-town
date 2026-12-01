@@ -494,9 +494,15 @@
 					},
 					"requires" : [
 						"allOf",
-						["citadel"],
-						["mageGuild1"],
-						["horde1"]
+						[
+							"citadel"
+						],
+						[
+							"mageGuild1"
+						],
+						[
+							"horde1"
+						]
 					],
 
 					"upgrades" : "dwellingUpLvl1"
@@ -512,9 +518,15 @@
 
 					"requires" : [
 						"allOf",
-						["castle"],
-						["blacksmith"],
-						["mageGuild1"]
+						[
+							"castle"
+						],
+						[
+							"blacksmith"
+						],
+						[
+							"mageGuild1"
+						]
 					],
 					"upgrades" : "dwellingUpLvl2"
 				},
@@ -530,9 +542,15 @@
 
 					"requires" : [
 						"allOf",
-						["castle"],
-						["mageGuild2"],
-						["special2"]
+						[
+							"castle"
+						],
+						[
+							"mageGuild2"
+						],
+						[
+							"special2"
+						]
 					],
 					"upgrades" : "dwellingUpLvl3"
 				},
@@ -547,9 +565,27 @@
 
 					"requires" : [
 						"allOf",
-						["castle"],
-						["mageGuild2"],
-						["anyOf", ["mageGuild3"], ["allOf", ["special2"], ["dwellingUpLvl3"]]]
+						[
+							"castle"
+						],
+						[
+							"mageGuild2"
+						],
+						[
+							"anyOf",
+							[
+								"mageGuild3"
+							],
+							[
+								"allOf",
+								[
+									"special2"
+								],
+								[
+									"dwellingUpLvl3"
+								]
+							]
+						]
 					],
 					"upgrades" : "dwellingUpLvl4"
 				},
@@ -563,9 +599,21 @@
 
 					"requires" : [
 						"allOf",
-						["castle"],
-						["mageGuild2"],
-						["anyOf", ["mageGuild3"], ["resourceSilo"]]
+						[
+							"castle"
+						],
+						[
+							"mageGuild2"
+						],
+						[
+							"anyOf",
+							[
+								"mageGuild3"
+							],
+							[
+								"resourceSilo"
+							]
+						]
 					],
 					"upgrades" : "dwellingUpLvl5"
 				},
@@ -582,9 +630,15 @@
 
 					"requires" : [
 						"allOf",
-						["castle"],
-						["mageGuild4"],
-						["resourceSilo"]
+						[
+							"castle"
+						],
+						[
+							"mageGuild4"
+						],
+						[
+							"resourceSilo"
+						]
 					],
 					"upgrades" : "dwellingUpLvl6"
 				},
@@ -599,9 +653,21 @@
 					},
 					"requires" : [
 						"allOf",
-						["castle"],
-						["mageGuild4"],
-						["anyOf", ["mageGuild5"], ["special1"]]
+						[
+							"castle"
+						],
+						[
+							"mageGuild4"
+						],
+						[
+							"anyOf",
+							[
+								"mageGuild5"
+							],
+							[
+								"special1"
+							]
+						]
 					],
 
 					"upgrades" : "dwellingUpLvl7"

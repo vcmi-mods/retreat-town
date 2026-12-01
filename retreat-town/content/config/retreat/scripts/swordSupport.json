@@ -1,14 +1,14 @@
 {
-  "swordSupport": {
-    "implements": "combatEvent",
-    "script": "combat/pagodaSwordSupport",
-    "patches": [],
-    "priority": 900,
-    "schema": {
-      "type": "object",
-      "properties": {},
-      "additionalProperties": false
-    },
-    "description": "{Sword Support}\nFree allied Sword\nCultivators support\nthis stack’s melee attacks."
-  }
+	"swordSupport" : {
+		"implements" : "combatEvent",
+		"script" : "combat/pagodaSwordSupport",
+		"patches" : [],
+		"priority" : 900,
+		"schema" : {
+			"type" : "object",
+			"properties" : {},
+			"additionalProperties" : false
+		},
+		"description" : "{Sword Support}\nFree allied Sword\nCultivators support\nthis stack’s melee attacks."
+	}
 }

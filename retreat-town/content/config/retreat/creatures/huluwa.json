@@ -1,49 +1,49 @@
 {
-  "amHuluwa": {
-    "name": {
-      "singular": "Huluwa",
-      "plural": "Huluwa"
-    },
-    "advMapAmount": {
-      "min": 10,
-      "max": 20
-    },
-    "faction": "retreat",
-    "aiValue": 548,
-    "attack": 9,
-    "cost": {
-      "gold": 350
-    },
-    "damage": {
-      "min": 9,
-      "max": 9
-    },
-    "defense": 9,
-    "fightValue": 480,
-    "graphics": {
-      "animation": "retreat/battle/CR221.def",
-      "animationTime": {
-        "attack": 1,
-        "idle": 10,
-        "walk": 1
-      },
-      "map": "retreat/map/AVW221.def",
-      "iconSmall": "retreat/iconsSmall/CPrS221.bmp",
-      "iconLarge": "retreat/iconsBig/CPrL221.bmp",
-      "timeBetweenFidgets": 1
-    },
-    "growth": 4,
-    "hitPoints": 35,
-    "level": 3,
-    "sound": {
-      "attack": "retreat/S199ATTK.wav",
-      "defend": "retreat/S199DFND.wav",
-      "killed": "retreat/S199KILL.wav",
-      "move": "retreat/S199MOVE.wav",
-      "shoot": "retreat/S199SHOT.wav",
-      "wince": "retreat/S199WNCE.wav"
-    },
-    "speed": 7,
-    "excludeFromRandomization": true
-  }
+	"amHuluwa" : {
+		"name" : {
+			"singular" : "Huluwa",
+			"plural" : "Huluwa"
+		},
+		"advMapAmount" : {
+			"min" : 10,
+			"max" : 20
+		},
+		"faction" : "retreat",
+		"aiValue" : 548,
+		"attack" : 9,
+		"cost" : {
+			"gold" : 350
+		},
+		"damage" : {
+			"min" : 9,
+			"max" : 9
+		},
+		"defense" : 9,
+		"fightValue" : 480,
+		"graphics" : {
+			"animation" : "retreat/battle/CR221.def",
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
+			},
+			"map" : "retreat/map/AVW221.def",
+			"iconSmall" : "retreat/iconsSmall/CPrS221.bmp",
+			"iconLarge" : "retreat/iconsBig/CPrL221.bmp",
+			"timeBetweenFidgets" : 1
+		},
+		"growth" : 4,
+		"hitPoints" : 35,
+		"level" : 3,
+		"sound" : {
+			"attack" : "retreat/S199ATTK.wav",
+			"defend" : "retreat/S199DFND.wav",
+			"killed" : "retreat/S199KILL.wav",
+			"move" : "retreat/S199MOVE.wav",
+			"shoot" : "retreat/S199SHOT.wav",
+			"wince" : "retreat/S199WNCE.wav"
+		},
+		"speed" : 7,
+		"excludeFromRandomization" : true
+	}
 }

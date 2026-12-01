@@ -1,14 +1,14 @@
 {
-  "swordWind": {
-    "implements": "combatEvent",
-    "script": "combat/pagodaSwordWind",
-    "patches": [],
-    "priority": 10,
-    "schema": {
-      "type": "object",
-      "properties": {},
-      "additionalProperties": false
-    },
-    "description": "Sword Wind"
-  }
+	"swordWind" : {
+		"implements" : "combatEvent",
+		"script" : "combat/pagodaSwordWind",
+		"patches" : [],
+		"priority" : 10,
+		"schema" : {
+			"type" : "object",
+			"properties" : {},
+			"additionalProperties" : false
+		},
+		"description" : "Sword Wind"
+	}
 }

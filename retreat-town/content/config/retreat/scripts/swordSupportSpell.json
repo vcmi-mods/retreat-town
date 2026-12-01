@@ -1,36 +1,36 @@
 {
-  "swordSupport": {
-    "name": "Sword Support",
-    "type": "ability",
-    "level": 0,
-    "targetType": "CREATURE",
-    "levels": {
-      "base": {
-        "range": "0",
-        "battleEffects": {
-          "damage": {
-            "type": "damage"
-          }
-        },
-        "targetModifier": {
-          "smart": true
-        },
-        "description": "Non-magical ranged-based support damage.",
-        "cost": 0,
-        "power": 0
-      },
-      "none": {},
-      "basic": {},
-      "advanced": {},
-      "expert": {}
-    },
-    "flags": {
-      "damage": true,
-      "negative": true,
-      "nonMagical": true
-    },
-    "school": {},
-    "power": 0,
-    "defaultGainChance": 0
-  }
+	"swordSupport" : {
+		"name" : "Sword Support",
+		"type" : "ability",
+		"level" : 0,
+		"targetType" : "CREATURE",
+		"levels" : {
+			"base" : {
+				"range" : "0",
+				"battleEffects" : {
+					"damage" : {
+						"type" : "damage"
+					}
+				},
+				"targetModifier" : {
+					"smart" : true
+				},
+				"description" : "Non-magical ranged-based support damage.",
+				"cost" : 0,
+				"power" : 0
+			},
+			"none" : {},
+			"basic" : {},
+			"advanced" : {},
+			"expert" : {}
+		},
+		"flags" : {
+			"damage" : true,
+			"negative" : true,
+			"nonMagical" : true
+		},
+		"school" : {},
+		"power" : 0,
+		"defaultGainChance" : 0
+	}
 }

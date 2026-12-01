@@ -1,14 +1,14 @@
 {
-  "dragonVitality": {
-    "implements": "combatEvent",
-    "script": "combat/pagodaDragonVitality",
-    "patches": [],
-    "priority": 100,
-    "schema": {
-      "type": "object",
-      "properties": {},
-      "additionalProperties": false
-    },
-    "description": "{Dragon Vitality}\n10 HP per dragon/round.\nRemoves temporary debuffs\nexcept Berserk."
-  }
+	"dragonVitality" : {
+		"implements" : "combatEvent",
+		"script" : "combat/pagodaDragonVitality",
+		"patches" : [],
+		"priority" : 100,
+		"schema" : {
+			"type" : "object",
+			"properties" : {},
+			"additionalProperties" : false
+		},
+		"description" : "{Dragon Vitality}\n10 HP per dragon/round.\nRemoves temporary debuffs\nexcept Berserk."
+	}
 }

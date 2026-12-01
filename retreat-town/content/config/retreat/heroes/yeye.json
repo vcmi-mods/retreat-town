@@ -1,56 +1,56 @@
 {
-  "01yeYe": {
-    "class": "vanguard",
-    "female": false,
-    "texts": {
-      "name": "Ye Ye",
-      "biography": "Ye Ye is the keeper of the Hulu Mountain and an admirable expert in botany. Not long ago, a pangolin dug through the mountain and accidentally released the sealed evil spirits. The old man is now calling up the 7 Hulu Brothers to hunt down the evil spirits again.",
-      "specialty": {
-        "description": "Hulu Leaves, Hulu Flowers and Hulu Earthroots gain +1 Speed and a 5% bonus to base Attack and Defense for each hero level. At the start of battle, summons one temporary Huluwa if there is a free hex. It gains 2 health per Hulu in the army and +2 Attack, Defense and damage for each hero level above 10. Huluwa does not remain after battle.",
-        "tooltip": "Creature Bonus: Hulu Leaves and Summon Huluwa",
-        "name": "Hulu Leaves"
-      }
-    },
-    "images": {
-      "specialtySmall": "retreat/heroes/yeYe/spec-small",
-      "specialtyLarge": "retreat/heroes/yeYe/spec-large",
-      "large": "retreat/heroes/yeYe/HPL001PL",
-      "small": "retreat/heroes/yeYe/HPS001PL"
-    },
-    "army": [
-      {
-        "creature": "amHuluLeaf",
-        "min": 15,
-        "max": 25
-      },
-      {
-        "creature": "amHuluLeaf",
-        "min": 15,
-        "max": 25
-      },
-      {
-        "creature": "amHuluLeaf",
-        "min": 15,
-        "max": 25
-      }
-    ],
-    "skills": [
-      {
-        "level": "advanced",
-        "skill": "pathfinding"
-      }
-    ],
-    "specialty": {
-      "creature": "amHuluLeaf",
-      "bonuses": {
-        "summonHuluwa": {
-          "type": "COMBAT_EVENT_TRIGGER",
-          "subtype": "yeYeSummon",
-          "val": 1,
-          "updater": "TIMES_HERO_LEVEL",
-          "hidden": true
-        }
-      }
-    }
-  }
+	"01yeYe" : {
+		"class" : "vanguard",
+		"female" : false,
+		"texts" : {
+			"name" : "Ye Ye",
+			"biography" : "Ye Ye is the keeper of the Hulu Mountain and an admirable expert in botany. Not long ago, a pangolin dug through the mountain and accidentally released the sealed evil spirits. The old man is now calling up the 7 Hulu Brothers to hunt down the evil spirits again.",
+			"specialty" : {
+				"description" : "Hulu Leaves, Hulu Flowers and Hulu Earthroots gain +1 Speed and a 5% bonus to base Attack and Defense for each hero level. At the start of battle, summons one temporary Huluwa if there is a free hex. It gains 2 health per Hulu in the army and +2 Attack, Defense and damage for each hero level above 10. Huluwa does not remain after battle.",
+				"tooltip" : "Creature Bonus: Hulu Leaves and Summon Huluwa",
+				"name" : "Hulu Leaves"
+			}
+		},
+		"images" : {
+			"specialtySmall" : "retreat/heroes/yeYe/spec-small",
+			"specialtyLarge" : "retreat/heroes/yeYe/spec-large",
+			"large" : "retreat/heroes/yeYe/HPL001PL",
+			"small" : "retreat/heroes/yeYe/HPS001PL"
+		},
+		"army" : [
+			{
+				"creature" : "amHuluLeaf",
+				"min" : 15,
+				"max" : 25
+			},
+			{
+				"creature" : "amHuluLeaf",
+				"min" : 15,
+				"max" : 25
+			},
+			{
+				"creature" : "amHuluLeaf",
+				"min" : 15,
+				"max" : 25
+			}
+		],
+		"skills" : [
+			{
+				"level" : "advanced",
+				"skill" : "pathfinding"
+			}
+		],
+		"specialty" : {
+			"creature" : "amHuluLeaf",
+			"bonuses" : {
+				"summonHuluwa" : {
+					"type" : "COMBAT_EVENT_TRIGGER",
+					"subtype" : "yeYeSummon",
+					"val" : 1,
+					"updater" : "TIMES_HERO_LEVEL",
+					"hidden" : true
+				}
+			}
+		}
+	}
 }

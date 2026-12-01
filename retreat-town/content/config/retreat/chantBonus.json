@@ -1,6 +1,6 @@
 {
-  "chantDamage": {
-    "hidden": true,
-    "description": "{Chant}\nIncreases physical damage against undead."
-  }
+	"chantDamage" : {
+		"hidden" : true,
+		"description" : "{Chant}\nIncreases physical damage against undead."
+	}
 }

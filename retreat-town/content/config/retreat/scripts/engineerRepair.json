@@ -1,14 +1,14 @@
 {
-  "engineerRepair": {
-    "implements": "combatEvent",
-    "script": "combat/pagodaEngineerRepair",
-    "patches": [],
-    "priority": 100,
-    "schema": {
-      "type": "object",
-      "properties": {},
-      "additionalProperties": false
-    },
-    "description": "{Field Repair}\nA surviving allied Ammo Cart repairs this war machine at the start of each round."
-  }
+	"engineerRepair" : {
+		"implements" : "combatEvent",
+		"script" : "combat/pagodaEngineerRepair",
+		"patches" : [],
+		"priority" : 100,
+		"schema" : {
+			"type" : "object",
+			"properties" : {},
+			"additionalProperties" : false
+		},
+		"description" : "{Field Repair}\nA surviving allied Ammo Cart repairs this war machine at the start of each round."
+	}
 }

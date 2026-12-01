@@ -1,51 +1,51 @@
 {
-  "dhutaFormation": {
-    "implements": "combatEvent",
-    "script": "combat/pagodaDhutaFormation",
-    "patches": [],
-    "priority": 1,
-    "schema": {
-      "type": "object",
-      "properties": {},
-      "additionalProperties": false
-    },
-    "description": "{Eighteen Bronze Men}\nMultiples of 18: absorbs\none qualifying hit\nper round."
-  },
-  "vajraFormation": {
-    "implements": "combatEvent",
-    "script": "combat/pagodaDhutaFormation",
-    "patches": [],
-    "priority": 1,
-    "schema": {
-      "type": "object",
-      "properties": {},
-      "additionalProperties": false
-    },
-    "description": "{Nine Gates Vajra}\nMultiples of 9: absorbs\none qualifying hit\nper round."
-  },
-  "core:damageCalculator": {
-    "patches": {
-      "appendItems": [
-        "damage/pagodaMonkeyDamage",
-        "damage/pagodaDhutaFormation",
-        "damage/pagodaBuddhaResolve",
-        "damage/pagodaChant",
-        "damage/pagodaSpiritFox"
-      ]
-    }
-  },
-  "core:damage": {
-    "patches": {
-      "appendItems": [
-        "spells/pagodaDhutaFormation"
-      ]
-    }
-  },
-  "core:fireShield": {
-    "patches": {
-      "appendItems": [
-        "combat/pagodaDhutaFireShield"
-      ]
-    }
-  }
+	"dhutaFormation" : {
+		"implements" : "combatEvent",
+		"script" : "combat/pagodaDhutaFormation",
+		"patches" : [],
+		"priority" : 1,
+		"schema" : {
+			"type" : "object",
+			"properties" : {},
+			"additionalProperties" : false
+		},
+		"description" : "{Eighteen Bronze Men}\nMultiples of 18: absorbs\none qualifying hit\nper round."
+	},
+	"vajraFormation" : {
+		"implements" : "combatEvent",
+		"script" : "combat/pagodaDhutaFormation",
+		"patches" : [],
+		"priority" : 1,
+		"schema" : {
+			"type" : "object",
+			"properties" : {},
+			"additionalProperties" : false
+		},
+		"description" : "{Nine Gates Vajra}\nMultiples of 9: absorbs\none qualifying hit\nper round."
+	},
+	"core:damageCalculator" : {
+		"patches" : {
+			"appendItems" : [
+				"damage/pagodaMonkeyDamage",
+				"damage/pagodaDhutaFormation",
+				"damage/pagodaBuddhaResolve",
+				"damage/pagodaChant",
+				"damage/pagodaSpiritFox"
+			]
+		}
+	},
+	"core:damage" : {
+		"patches" : {
+			"appendItems" : [
+				"spells/pagodaDhutaFormation"
+			]
+		}
+	},
+	"core:fireShield" : {
+		"patches" : {
+			"appendItems" : [
+				"combat/pagodaDhutaFireShield"
+			]
+		}
+	}
 }

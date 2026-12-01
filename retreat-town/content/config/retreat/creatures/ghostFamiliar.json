@@ -1,58 +1,58 @@
 {
-  "amGhostFamiliar": {
-    "name": {
-      "singular": "Ghost Familiar",
-      "plural": "Ghost Familiars"
-    },
-    "faction": "core:necropolis",
-    "level": 3,
-    "special": true,
-    "excludeFromRandomization": true,
-    "aiValue": 250,
-    "fightValue": 205,
-    "attack": 7,
-    "defense": 7,
-    "damage": {
-      "min": 3,
-      "max": 5
-    },
-    "hitPoints": 18,
-    "speed": 7,
-    "growth": 7,
-    "cost": {
-      "gold": 230
-    },
-    "advMapAmount": {
-      "min": 12,
-      "max": 20
-    },
-    "graphics": {
-      "animation": "CWRAIT.DEF",
-      "animationTime": {
-        "attack": 1,
-        "walk": 1,
-        "idle": 10
-      },
-      "timeBetweenFidgets": 1,
-      "iconSmall": "CPRSMALL.DEF:0:63",
-      "iconLarge": "TWCRPORT.DEF:0:63",
-      "mapAttackFromRight": "AvWattak.def:0:122",
-      "mapAttackFromLeft": "AvWattak.def:0:123"
-    },
-    "sound": {
-      "attack": "WRTHATTK.wav",
-      "defend": "WRTHDFND.wav",
-      "killed": "WRTHKILL.wav",
-      "move": "WRTHMOVE.wav",
-      "wince": "WRTHWNCE.wav"
-    },
-    "abilities": {
-      "undead": {
-        "type": "UNDEAD"
-      },
-      "canFly": {
-        "type": "FLYING"
-      }
-    }
-  }
+	"amGhostFamiliar" : {
+		"name" : {
+			"singular" : "Ghost Familiar",
+			"plural" : "Ghost Familiars"
+		},
+		"faction" : "core:necropolis",
+		"level" : 3,
+		"special" : true,
+		"excludeFromRandomization" : true,
+		"aiValue" : 250,
+		"fightValue" : 205,
+		"attack" : 7,
+		"defense" : 7,
+		"damage" : {
+			"min" : 3,
+			"max" : 5
+		},
+		"hitPoints" : 18,
+		"speed" : 7,
+		"growth" : 7,
+		"cost" : {
+			"gold" : 230
+		},
+		"advMapAmount" : {
+			"min" : 12,
+			"max" : 20
+		},
+		"graphics" : {
+			"animation" : "CWRAIT.DEF",
+			"animationTime" : {
+				"attack" : 1,
+				"walk" : 1,
+				"idle" : 10
+			},
+			"timeBetweenFidgets" : 1,
+			"iconSmall" : "CPRSMALL.DEF:0:63",
+			"iconLarge" : "TWCRPORT.DEF:0:63",
+			"mapAttackFromRight" : "AvWattak.def:0:122",
+			"mapAttackFromLeft" : "AvWattak.def:0:123"
+		},
+		"sound" : {
+			"attack" : "WRTHATTK.wav",
+			"defend" : "WRTHDFND.wav",
+			"killed" : "WRTHKILL.wav",
+			"move" : "WRTHMOVE.wav",
+			"wince" : "WRTHWNCE.wav"
+		},
+		"abilities" : {
+			"undead" : {
+				"type" : "UNDEAD"
+			},
+			"canFly" : {
+				"type" : "FLYING"
+			}
+		}
+	}
 }

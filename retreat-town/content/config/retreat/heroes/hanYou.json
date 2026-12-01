@@ -1,59 +1,59 @@
 {
-  "04hanYou": {
-    "class": "vanguard",
-    "female": false,
-    "texts": {
-      "name": "Han You",
-      "biography": "Han Yu is a cold-blooded professional contract killer. If you want to do business with him, make sure you have enough money.",
-      "specialty": {
-        "description": "Cultivators, Sword Cultivators and Celestial Cultivators gain +1 Speed and a 5% bonus to base Attack and Defense for every 3 full hero levels. At the start of battle, Sword Wind grants Sword Cultivators and Celestial Cultivators +1 Speed for a combined total of at least 20 of these creatures, and another +1 for each doubling of that total (40, 80, 160, etc.). The bonus lasts for the battle.",
-        "tooltip": "Creature Bonus: Cultivators",
-        "name": "Cultivators"
-      }
-    },
-    "images": {
-      "specialtySmall": "retreat/heroes/hanYou/spec-small",
-      "specialtyLarge": "retreat/heroes/hanYou/spec-large",
-      "large": "retreat/heroes/hanYou/HPL003PL",
-      "small": "retreat/heroes/hanYou/HPS003PL"
-    },
-    "army": [
-      {
-        "creature": "amHuluLeaf",
-        "min": 15,
-        "max": 25
-      },
-      {
-        "creature": "amCultivator",
-        "min": 3,
-        "max": 4
-      },
-      {
-        "creature": "amCultivator",
-        "min": 3,
-        "max": 4
-      }
-    ],
-    "skills": [
-      {
-        "level": "basic",
-        "skill": "logistics"
-      },
-      {
-        "level": "basic",
-        "skill": "offence"
-      }
-    ],
-    "specialty": {
-      "creature": "amCultivator",
-      "bonuses": {
-        "swordWind": {
-          "type": "COMBAT_EVENT_TRIGGER",
-          "subtype": "swordWind",
-          "val": 1,
-          "hidden": true
-        }
-      }
-    }
-  }
+	"04hanYou" : {
+		"class" : "vanguard",
+		"female" : false,
+		"texts" : {
+			"name" : "Han You",
+			"biography" : "Han Yu is a cold-blooded professional contract killer. If you want to do business with him, make sure you have enough money.",
+			"specialty" : {
+				"description" : "Cultivators, Sword Cultivators and Celestial Cultivators gain +1 Speed and a 5% bonus to base Attack and Defense for every 3 full hero levels. At the start of battle, Sword Wind grants Sword Cultivators and Celestial Cultivators +1 Speed for a combined total of at least 20 of these creatures, and another +1 for each doubling of that total (40, 80, 160, etc.). The bonus lasts for the battle.",
+				"tooltip" : "Creature Bonus: Cultivators",
+				"name" : "Cultivators"
+			}
+		},
+		"images" : {
+			"specialtySmall" : "retreat/heroes/hanYou/spec-small",
+			"specialtyLarge" : "retreat/heroes/hanYou/spec-large",
+			"large" : "retreat/heroes/hanYou/HPL003PL",
+			"small" : "retreat/heroes/hanYou/HPS003PL"
+		},
+		"army" : [
+			{
+				"creature" : "amHuluLeaf",
+				"min" : 15,
+				"max" : 25
+			},
+			{
+				"creature" : "amCultivator",
+				"min" : 3,
+				"max" : 4
+			},
+			{
+				"creature" : "amCultivator",
+				"min" : 3,
+				"max" : 4
+			}
+		],
+		"skills" : [
+			{
+				"level" : "basic",
+				"skill" : "logistics"
+			},
+			{
+				"level" : "basic",
+				"skill" : "offence"
+			}
+		],
+		"specialty" : {
+			"creature" : "amCultivator",
+			"bonuses" : {
+				"swordWind" : {
+					"type" : "COMBAT_EVENT_TRIGGER",
+					"subtype" : "swordWind",
+					"val" : 1,
+					"hidden" : true
+				}
+			}
+		}
+	}
 }

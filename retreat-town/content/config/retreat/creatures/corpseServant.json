@@ -1,55 +1,55 @@
 {
-  "amCorpseServant": {
-    "name": {
-      "singular": "Corpse Servant",
-      "plural": "Corpse Servants"
-    },
-    "faction": "core:necropolis",
-    "level": 2,
-    "special": true,
-    "excludeFromRandomization": true,
-    "aiValue": 98,
-    "fightValue": 135,
-    "attack": 5,
-    "defense": 5,
-    "damage": {
-      "min": 2,
-      "max": 3
-    },
-    "hitPoints": 15,
-    "speed": 3,
-    "growth": 8,
-    "cost": {
-      "gold": 100
-    },
-    "advMapAmount": {
-      "min": 12,
-      "max": 20
-    },
-    "graphics": {
-      "animation": "CZOMBI.DEF",
-      "animationTime": {
-        "attack": 1,
-        "walk": 1,
-        "idle": 10
-      },
-      "timeBetweenFidgets": 1,
-      "iconSmall": "CPRSMALL.DEF:0:60",
-      "iconLarge": "TWCRPORT.DEF:0:60",
-      "mapAttackFromRight": "AvWattak.def:0:116",
-      "mapAttackFromLeft": "AvWattak.def:0:117"
-    },
-    "sound": {
-      "attack": "ZOMBATTK.wav",
-      "defend": "ZOMBDFND.wav",
-      "killed": "ZOMBKILL.wav",
-      "move": "ZOMBMOVE.wav",
-      "wince": "ZOMBWNCE.wav"
-    },
-    "abilities": {
-      "undead": {
-        "type": "UNDEAD"
-      }
-    }
-  }
+	"amCorpseServant" : {
+		"name" : {
+			"singular" : "Corpse Servant",
+			"plural" : "Corpse Servants"
+		},
+		"faction" : "core:necropolis",
+		"level" : 2,
+		"special" : true,
+		"excludeFromRandomization" : true,
+		"aiValue" : 98,
+		"fightValue" : 135,
+		"attack" : 5,
+		"defense" : 5,
+		"damage" : {
+			"min" : 2,
+			"max" : 3
+		},
+		"hitPoints" : 15,
+		"speed" : 3,
+		"growth" : 8,
+		"cost" : {
+			"gold" : 100
+		},
+		"advMapAmount" : {
+			"min" : 12,
+			"max" : 20
+		},
+		"graphics" : {
+			"animation" : "CZOMBI.DEF",
+			"animationTime" : {
+				"attack" : 1,
+				"walk" : 1,
+				"idle" : 10
+			},
+			"timeBetweenFidgets" : 1,
+			"iconSmall" : "CPRSMALL.DEF:0:60",
+			"iconLarge" : "TWCRPORT.DEF:0:60",
+			"mapAttackFromRight" : "AvWattak.def:0:116",
+			"mapAttackFromLeft" : "AvWattak.def:0:117"
+		},
+		"sound" : {
+			"attack" : "ZOMBATTK.wav",
+			"defend" : "ZOMBDFND.wav",
+			"killed" : "ZOMBKILL.wav",
+			"move" : "ZOMBMOVE.wav",
+			"wince" : "ZOMBWNCE.wav"
+		},
+		"abilities" : {
+			"undead" : {
+				"type" : "UNDEAD"
+			}
+		}
+	}
 }

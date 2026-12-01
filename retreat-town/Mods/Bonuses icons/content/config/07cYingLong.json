@@ -1,12 +1,12 @@
 {
-  "retreat-town:amYingLong": {
-    "abilities": {
-      "canFly": {
-        "icon": "bonuses/e_fly_levitate.png"
-      },
-      "twohexattackbreath": {
-        "icon": "bonuses/e_breath_yinglong.png"
-      }
-    }
-  }
+	"retreat-town:amYingLong" : {
+		"abilities" : {
+			"canFly" : {
+				"icon" : "bonuses/e_fly_levitate.png"
+			},
+			"twohexattackbreath" : {
+				"icon" : "bonuses/e_breath_yinglong.png"
+			}
+		}
+	}
 }

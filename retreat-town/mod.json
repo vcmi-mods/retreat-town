@@ -1,245 +1,245 @@
 {
-  "name": "Pagoda",
-  "description": "Retreat Town ported from vcmi",
-  "author": "XEricSin, Zeryss, acidchalk, avatar, Fabrice.",
-  "contact": "https://vk.com/club161023181",
-  "version": "1.0.0",
-  "modType": "Town",
-  "compatibility": {
-    "min": "1.8.0"
-  },
-  "changelog": {
-    "1.0.0": [
-      "Retreat is now Pagoda town to be more in line with H3 naming convention.",
-      "Town is now more close to original Ben Yan's ERA version.",
-      "Reworked balance, stats, costs, specialties.",
-      "chatGPT converted some ERM scripts into jsons and lua to recreate original mechanics as close as possible. Tested, but expect various bugs.",
-      "Read in-build wikipedia to learn about changes in creature abilities.",
-	  "This update most likely CAN BREAK SAVES",
-	  "There are some placeholder icons. Maybe someone can make proper ones"
-    ],	  
-    "0.9.0": [
-      "Fixed Cultivators price"
-    ],
-    "0.8.9": [
-      "Added additional creatures abilities icons by Kurek"
-    ],
-    "0.8.8": [
-      "Updated french translation",
-      "Fix the perspective of the statue of the goddess"
-    ],
-    "0.8.7": [
-      "Added few ability icons"
-    ],
-    "0.8.6": [
-      "Update to vcmi-1.7 format"
-    ],
-    "0.8.5": [
-      "Changed Wang Quan specialy"
-    ],
-    "0.8.4": [
-      "Fix Grail not to produce gold"
-    ],
-    "0.8.3": [
-      "Update to vcmi-1.6 format"
-    ],
-    "0.8.2": [
-      "Polish translation by FallainBlack"
-    ],
-    "0.8.0": [
-      "Lord Hawk's town balance"
-    ],
-    "0.7.1": [
-      "New creature portraits by Aphra"
-    ],
-    "0.7.0": [
-      "Line-up changes",
-      "Third upgrades added"
-    ],
-    "0.6.3": [
-      "Updated chinese translation"
-    ],
-    "0.6.2": [
-      "New town and citadel sprites on map"
-    ],
-    "0.6.1": [
-      "Updated russian translation"
-    ],
-    "0.6.0": [
-      "Russian translation by Anton Sergeew "
-    ],
-    "0.5.9": [
-      "New town theme by Fabrice-TIERCELIN and AI Udio"
-    ],
-    "0.5.8": [
-      "Added the creatures' stackExp, fixed the commander and other bugs"
-    ],
-    "0.5.7": [
-      "Improved chinese translation",
-      "More suitable sounds",
-      "Few graphical minor improvements"
-    ],
-    "0.5.6": [
-      "Fixed missing graphic for 7th lvl dwelling in townscreen"
-    ],
-    "0.5.5": [
-      "New portraits",
-      "Improved french translation"
-    ],
-    "0.5.4": [
-      "Update to vcmi-1.3"
-    ],
-    "0.5.3": [
-      "Chinese translation from https://www.h3wog.com/thread-77661-1-1.html"
-    ],
-    "0.5.2": [
-      "Update to vcmi-1.2"
-    ],
-    "0.5.1": [
-      "Special buildings support"
-    ],
-    "0.5.0": [
-      "Re-worked mod to match ERA original version"
-    ]
-  },
-  "chinese": {
-    "name": "逐鹿城",
-    "description": "桃源是一个以中国风为设计要素的种族，取材自中国的神话传说和后世的玄幻小说，有着独有的国风韵味。",
-    "translations": [
-      "translation/retreat/chinese.json",
-      "translation/pagoda/chinese.json"
-    ]
-  },
-  "french": {
-    "name": "Retraite",
-    "description": "Ville chinoise à l'âge d'or de l'empire du milieu",
-    "translations": [
-      "translation/retreat/french.json"
-    ]
-  },
-  "polish": {
-    "name": "Pagoda",
-    "description": "Ostoja - miasto w stylu dalekowschodnim",
-    "translations": [
-      "translation/retreat/polish.json",
-      "translation/pagoda/polish.json"
-    ]
-  },
-  "german": {
-    "name": "Rückzugsort",
-    "description": "Rückzugsort Stadt",
-    "translations": [
-      "translation/retreat/german.json"
-    ]
-  },
-  "russian": {
-    "name": "Аметист",
-    "description": "Новый город Аметист (ориг - Retreat), созданный в стиле восточной мифологии.",
-    "translations": [
-      "translation/retreat/russian.json"
-    ]
-  },
-  "factions": [
-    "config/retreat/town/buildings",
-    "config/retreat/town/faction",
-    "config/retreat/town/siege",
-    "config/retreat/town/spells",
-    "config/retreat/town/structures",
-    "config/retreat/town/puzzle"
-  ],
-  "creatures": [
-    "config/retreat/creatures/01aHuluLeaf",
-    "config/retreat/creatures/01bHuluFlower",
-    "config/retreat/creatures/01cHuluVine",
-    "config/retreat/creatures/02aMonkey",
-    "config/retreat/creatures/02bMonkeyElder",
-    "config/retreat/creatures/02cMonkeyLeader",
-    "config/retreat/creatures/03aCultivator",
-    "config/retreat/creatures/03bSwordCultivator",
-    "config/retreat/creatures/03cGoldenCoreCultivator",
-    "config/retreat/creatures/04aDhutaWalker",
-    "config/retreat/creatures/04bDhutaSeeker",
-    "config/retreat/creatures/04cDhutaVenerable",
-    "config/retreat/creatures/05aDeerGirl",
-    "config/retreat/creatures/05bDeerFairy",
-    "config/retreat/creatures/05cJueRu",
-    "config/retreat/creatures/06aSnakeGrasper",
-    "config/retreat/creatures/06bSnakeBearer",
-    "config/retreat/creatures/06cJiuYing",
-    "config/retreat/creatures/07aFireDragon",
-    "config/retreat/creatures/07bJadeDragon",
-    "config/retreat/creatures/07cYingLong",
-    "config/retreat/creatures/pengHou",
-    "config/retreat/creatures/goldenLion",
-    "config/retreat/creatures/stackExp",
-    "config/retreat/creatures/huluwa",
-    "config/retreat/creatures/soulReaper.json",
-    "config/retreat/creatures/ghostFamiliar.json",
-    "config/retreat/creatures/corpseServant.json",
-    "config/retreat/serpentineNatureCreatures.json",
-    "config/retreat/creatures/wiki"
-  ],
-  "artifacts": [
-    "config/retreat/artifacts/GoldenLion"
-  ],
-  "heroClasses": [
-    "config/retreat/classes/vanguard",
-    "config/retreat/classes/yingYanMaster"
-  ],
-  "heroes": [
-    "config/retreat/heroes/dingChan",
-    "config/retreat/heroes/faHai",
-    "config/retreat/heroes/fuGui",
-    "config/retreat/heroes/hanYou",
-    "config/retreat/heroes/huangPao",
-    "config/retreat/heroes/luDaShi",
-    "config/retreat/heroes/lvMu",
-    "config/retreat/heroes/mengDie",
-    "config/retreat/heroes/shanXianSheng",
-    "config/retreat/heroes/sunXiaoHou",
-    "config/retreat/heroes/sunYing",
-    "config/retreat/heroes/wangQuan",
-    "config/retreat/heroes/xiaoKui",
-    "config/retreat/heroes/xiaoQing",
-    "config/retreat/heroes/yan",
-    "config/retreat/heroes/yeye"
-  ],
-  "objects": [
-    "config/retreat/dwellings"
-  ],
-  "scripts": [
-    "config/retreat/scripts/sevenSeeds.json",
-    "config/retreat/scripts/pixieSummon.json",
-    "config/retreat/scripts/monkeyAbilities.json",
-    "config/retreat/scripts/swordDash.json",
-    "config/retreat/scripts/swordSupport.json",
-    "config/retreat/scripts/dhutaFormation.json",
-    "config/retreat/scripts/buddhaEnlightenment.json",
-    "config/retreat/scripts/deerMadness.json",
-    "config/retreat/scripts/deerSacrifice.json",
-    "config/retreat/scripts/snakePetrification.json",
-    "config/retreat/scripts/dragonVitality.json",
-    "config/retreat/scripts/yeYeSummon.json",
-    "config/retreat/scripts/swordWind.json",
-    "config/retreat/scripts/soulHook.json",
-    "config/retreat/scripts/fiveGhosts.json",
-    "config/retreat/scripts/engineerRepair.json",
-    "config/retreat/scripts/corpseServitude.json",
-    "config/retreat/scripts/butterflyDance.json"
-  ],
-  "english": {
-    "translations": [
-      "translation/pagoda/english.json"
-    ]
-  },
-  "spells": [
-    "config/retreat/scripts/swordDashSpell.json",
-    "config/retreat/scripts/swordSupportSpell.json",
-    "config/retreat/scripts/snakePetrificationSpell.json"
-  ],
-  "bonuses": [
-    "config/retreat/chantBonus.json",
-    "config/retreat/spiritFoxBonus.json",
-    "config/retreat/serpentineNature.json"
-  ]
+	"name" : "Pagoda",
+	"description" : "Retreat Town ported from vcmi",
+	"author" : "XEricSin, Zeryss, acidchalk, avatar, Fabrice.",
+	"contact" : "https://vk.com/club161023181",
+	"version" : "1.0.0",
+	"modType" : "Town",
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
+	"changelog" : {
+		"1.0.0" : [
+			"Retreat is now Pagoda town to be more in line with H3 naming convention.",
+			"Town is now more close to original Ben Yan's ERA version.",
+			"Reworked balance, stats, costs, specialties.",
+			"chatGPT converted some ERM scripts into jsons and lua to recreate original mechanics as close as possible. Tested, but expect various bugs.",
+			"Read in-build wikipedia to learn about changes in creature abilities.",
+			"This update most likely CAN BREAK SAVES",
+			"There are some placeholder icons. Maybe someone can make proper ones"
+		],
+		"0.9.0" : [
+			"Fixed Cultivators price"
+		],
+		"0.8.9" : [
+			"Added additional creatures abilities icons by Kurek"
+		],
+		"0.8.8" : [
+			"Updated french translation",
+			"Fix the perspective of the statue of the goddess"
+		],
+		"0.8.7" : [
+			"Added few ability icons"
+		],
+		"0.8.6" : [
+			"Update to vcmi-1.7 format"
+		],
+		"0.8.5" : [
+			"Changed Wang Quan specialy"
+		],
+		"0.8.4" : [
+			"Fix Grail not to produce gold"
+		],
+		"0.8.3" : [
+			"Update to vcmi-1.6 format"
+		],
+		"0.8.2" : [
+			"Polish translation by FallainBlack"
+		],
+		"0.8.0" : [
+			"Lord Hawk's town balance"
+		],
+		"0.7.1" : [
+			"New creature portraits by Aphra"
+		],
+		"0.7.0" : [
+			"Line-up changes",
+			"Third upgrades added"
+		],
+		"0.6.3" : [
+			"Updated chinese translation"
+		],
+		"0.6.2" : [
+			"New town and citadel sprites on map"
+		],
+		"0.6.1" : [
+			"Updated russian translation"
+		],
+		"0.6.0" : [
+			"Russian translation by Anton Sergeew "
+		],
+		"0.5.9" : [
+			"New town theme by Fabrice-TIERCELIN and AI Udio"
+		],
+		"0.5.8" : [
+			"Added the creatures' stackExp, fixed the commander and other bugs"
+		],
+		"0.5.7" : [
+			"Improved chinese translation",
+			"More suitable sounds",
+			"Few graphical minor improvements"
+		],
+		"0.5.6" : [
+			"Fixed missing graphic for 7th lvl dwelling in townscreen"
+		],
+		"0.5.5" : [
+			"New portraits",
+			"Improved french translation"
+		],
+		"0.5.4" : [
+			"Update to vcmi-1.3"
+		],
+		"0.5.3" : [
+			"Chinese translation from https://www.h3wog.com/thread-77661-1-1.html"
+		],
+		"0.5.2" : [
+			"Update to vcmi-1.2"
+		],
+		"0.5.1" : [
+			"Special buildings support"
+		],
+		"0.5.0" : [
+			"Re-worked mod to match ERA original version"
+		]
+	},
+	"chinese" : {
+		"name" : "逐鹿城",
+		"description" : "桃源是一个以中国风为设计要素的种族，取材自中国的神话传说和后世的玄幻小说，有着独有的国风韵味。",
+		"translations" : [
+			"translation/retreat/chinese.json",
+			"translation/pagoda/chinese.json"
+		]
+	},
+	"french" : {
+		"name" : "Retraite",
+		"description" : "Ville chinoise à l'âge d'or de l'empire du milieu",
+		"translations" : [
+			"translation/retreat/french.json"
+		]
+	},
+	"polish" : {
+		"name" : "Pagoda",
+		"description" : "Ostoja - miasto w stylu dalekowschodnim",
+		"translations" : [
+			"translation/retreat/polish.json",
+			"translation/pagoda/polish.json"
+		]
+	},
+	"german" : {
+		"name" : "Rückzugsort",
+		"description" : "Rückzugsort Stadt",
+		"translations" : [
+			"translation/retreat/german.json"
+		]
+	},
+	"russian" : {
+		"name" : "Аметист",
+		"description" : "Новый город Аметист (ориг - Retreat), созданный в стиле восточной мифологии.",
+		"translations" : [
+			"translation/retreat/russian.json"
+		]
+	},
+	"factions" : [
+		"config/retreat/town/buildings",
+		"config/retreat/town/faction",
+		"config/retreat/town/siege",
+		"config/retreat/town/spells",
+		"config/retreat/town/structures",
+		"config/retreat/town/puzzle"
+	],
+	"creatures" : [
+		"config/retreat/creatures/01aHuluLeaf",
+		"config/retreat/creatures/01bHuluFlower",
+		"config/retreat/creatures/01cHuluVine",
+		"config/retreat/creatures/02aMonkey",
+		"config/retreat/creatures/02bMonkeyElder",
+		"config/retreat/creatures/02cMonkeyLeader",
+		"config/retreat/creatures/03aCultivator",
+		"config/retreat/creatures/03bSwordCultivator",
+		"config/retreat/creatures/03cGoldenCoreCultivator",
+		"config/retreat/creatures/04aDhutaWalker",
+		"config/retreat/creatures/04bDhutaSeeker",
+		"config/retreat/creatures/04cDhutaVenerable",
+		"config/retreat/creatures/05aDeerGirl",
+		"config/retreat/creatures/05bDeerFairy",
+		"config/retreat/creatures/05cJueRu",
+		"config/retreat/creatures/06aSnakeGrasper",
+		"config/retreat/creatures/06bSnakeBearer",
+		"config/retreat/creatures/06cJiuYing",
+		"config/retreat/creatures/07aFireDragon",
+		"config/retreat/creatures/07bJadeDragon",
+		"config/retreat/creatures/07cYingLong",
+		"config/retreat/creatures/pengHou",
+		"config/retreat/creatures/goldenLion",
+		"config/retreat/creatures/stackExp",
+		"config/retreat/creatures/huluwa",
+		"config/retreat/creatures/soulReaper.json",
+		"config/retreat/creatures/ghostFamiliar.json",
+		"config/retreat/creatures/corpseServant.json",
+		"config/retreat/serpentineNatureCreatures.json",
+		"config/retreat/creatures/wiki"
+	],
+	"artifacts" : [
+		"config/retreat/artifacts/GoldenLion"
+	],
+	"heroClasses" : [
+		"config/retreat/classes/vanguard",
+		"config/retreat/classes/yingYanMaster"
+	],
+	"heroes" : [
+		"config/retreat/heroes/dingChan",
+		"config/retreat/heroes/faHai",
+		"config/retreat/heroes/fuGui",
+		"config/retreat/heroes/hanYou",
+		"config/retreat/heroes/huangPao",
+		"config/retreat/heroes/luDaShi",
+		"config/retreat/heroes/lvMu",
+		"config/retreat/heroes/mengDie",
+		"config/retreat/heroes/shanXianSheng",
+		"config/retreat/heroes/sunXiaoHou",
+		"config/retreat/heroes/sunYing",
+		"config/retreat/heroes/wangQuan",
+		"config/retreat/heroes/xiaoKui",
+		"config/retreat/heroes/xiaoQing",
+		"config/retreat/heroes/yan",
+		"config/retreat/heroes/yeye"
+	],
+	"objects" : [
+		"config/retreat/dwellings"
+	],
+	"scripts" : [
+		"config/retreat/scripts/sevenSeeds.json",
+		"config/retreat/scripts/pixieSummon.json",
+		"config/retreat/scripts/monkeyAbilities.json",
+		"config/retreat/scripts/swordDash.json",
+		"config/retreat/scripts/swordSupport.json",
+		"config/retreat/scripts/dhutaFormation.json",
+		"config/retreat/scripts/buddhaEnlightenment.json",
+		"config/retreat/scripts/deerMadness.json",
+		"config/retreat/scripts/deerSacrifice.json",
+		"config/retreat/scripts/snakePetrification.json",
+		"config/retreat/scripts/dragonVitality.json",
+		"config/retreat/scripts/yeYeSummon.json",
+		"config/retreat/scripts/swordWind.json",
+		"config/retreat/scripts/soulHook.json",
+		"config/retreat/scripts/fiveGhosts.json",
+		"config/retreat/scripts/engineerRepair.json",
+		"config/retreat/scripts/corpseServitude.json",
+		"config/retreat/scripts/butterflyDance.json"
+	],
+	"english" : {
+		"translations" : [
+			"translation/pagoda/english.json"
+		]
+	},
+	"spells" : [
+		"config/retreat/scripts/swordDashSpell.json",
+		"config/retreat/scripts/swordSupportSpell.json",
+		"config/retreat/scripts/snakePetrificationSpell.json"
+	],
+	"bonuses" : [
+		"config/retreat/chantBonus.json",
+		"config/retreat/spiritFoxBonus.json",
+		"config/retreat/serpentineNature.json"
+	]
 }

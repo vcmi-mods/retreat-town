@@ -1,36 +1,36 @@
 {
-  "swordDash": {
-    "name": "Sword Dash",
-    "type": "ability",
-    "level": 0,
-    "targetType": "CREATURE",
-    "levels": {
-      "base": {
-        "range": "0",
-        "battleEffects": {
-          "damage": {
-            "type": "damage"
-          }
-        },
-        "targetModifier": {
-          "smart": true
-        },
-        "description": "When flying in a straight line, deals melee-based non-magical ability damage to enemy stacks passed over. Blocking obstacles and intact walls prevent the effect. Triggers once per action.",
-        "cost": 0,
-        "power": 0
-      },
-      "none": {},
-      "basic": {},
-      "advanced": {},
-      "expert": {}
-    },
-    "flags": {
-      "damage": true,
-      "negative": true,
-      "nonMagical": true
-    },
-    "school": {},
-    "power": 0,
-    "defaultGainChance": 0
-  }
+	"swordDash" : {
+		"name" : "Sword Dash",
+		"type" : "ability",
+		"level" : 0,
+		"targetType" : "CREATURE",
+		"levels" : {
+			"base" : {
+				"range" : "0",
+				"battleEffects" : {
+					"damage" : {
+						"type" : "damage"
+					}
+				},
+				"targetModifier" : {
+					"smart" : true
+				},
+				"description" : "When flying in a straight line, deals melee-based non-magical ability damage to enemy stacks passed over. Blocking obstacles and intact walls prevent the effect. Triggers once per action.",
+				"cost" : 0,
+				"power" : 0
+			},
+			"none" : {},
+			"basic" : {},
+			"advanced" : {},
+			"expert" : {}
+		},
+		"flags" : {
+			"damage" : true,
+			"negative" : true,
+			"nonMagical" : true
+		},
+		"school" : {},
+		"power" : 0,
+		"defaultGainChance" : 0
+	}
 }

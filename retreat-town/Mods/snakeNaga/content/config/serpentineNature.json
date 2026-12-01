@@ -1,90 +1,90 @@
 {
-  "naga-town:nagalv2": {
-    "abilities": {
-      "pagodaSerpentineNature": {
-        "type": "retreat-town:serpentineNature",
-        "val": 1
-      }
-    }
-  },
-  "naga-town:nagalv2up": {
-    "abilities": {
-      "pagodaSerpentineNature": {
-        "type": "retreat-town:serpentineNature",
-        "val": 1
-      }
-    }
-  },
-  "naga-town:nagalv2th": {
-    "abilities": {
-      "pagodaSerpentineNature": {
-        "type": "retreat-town:serpentineNature",
-        "val": 1
-      }
-    }
-  },
-  "naga-town:nagalv4": {
-    "abilities": {
-      "pagodaSerpentineNature": {
-        "type": "retreat-town:serpentineNature",
-        "val": 1
-      }
-    }
-  },
-  "naga-town:nagalv4up": {
-    "abilities": {
-      "pagodaSerpentineNature": {
-        "type": "retreat-town:serpentineNature",
-        "val": 1
-      }
-    }
-  },
-  "naga-town:nagalv4th": {
-    "abilities": {
-      "pagodaSerpentineNature": {
-        "type": "retreat-town:serpentineNature",
-        "val": 1
-      }
-    }
-  },
-  "naga-town:nagalv4th1": {
-    "abilities": {
-      "pagodaSerpentineNature": {
-        "type": "retreat-town:serpentineNature",
-        "val": 1
-      }
-    }
-  },
-  "naga-town:nagalv5": {
-    "abilities": {
-      "pagodaSerpentineNature": {
-        "type": "retreat-town:serpentineNature",
-        "val": 1
-      }
-    }
-  },
-  "naga-town:nagalv5up": {
-    "abilities": {
-      "pagodaSerpentineNature": {
-        "type": "retreat-town:serpentineNature",
-        "val": 1
-      }
-    }
-  },
-  "naga-town:nagalv5th1": {
-    "abilities": {
-      "pagodaSerpentineNature": {
-        "type": "retreat-town:serpentineNature",
-        "val": 1
-      }
-    }
-  },
-  "naga-town:nagalv5th2": {
-    "abilities": {
-      "pagodaSerpentineNature": {
-        "type": "retreat-town:serpentineNature",
-        "val": 1
-      }
-    }
-  }
+	"naga-town:nagalv2" : {
+		"abilities" : {
+			"pagodaSerpentineNature" : {
+				"type" : "retreat-town:serpentineNature",
+				"val" : 1
+			}
+		}
+	},
+	"naga-town:nagalv2up" : {
+		"abilities" : {
+			"pagodaSerpentineNature" : {
+				"type" : "retreat-town:serpentineNature",
+				"val" : 1
+			}
+		}
+	},
+	"naga-town:nagalv2th" : {
+		"abilities" : {
+			"pagodaSerpentineNature" : {
+				"type" : "retreat-town:serpentineNature",
+				"val" : 1
+			}
+		}
+	},
+	"naga-town:nagalv4" : {
+		"abilities" : {
+			"pagodaSerpentineNature" : {
+				"type" : "retreat-town:serpentineNature",
+				"val" : 1
+			}
+		}
+	},
+	"naga-town:nagalv4up" : {
+		"abilities" : {
+			"pagodaSerpentineNature" : {
+				"type" : "retreat-town:serpentineNature",
+				"val" : 1
+			}
+		}
+	},
+	"naga-town:nagalv4th" : {
+		"abilities" : {
+			"pagodaSerpentineNature" : {
+				"type" : "retreat-town:serpentineNature",
+				"val" : 1
+			}
+		}
+	},
+	"naga-town:nagalv4th1" : {
+		"abilities" : {
+			"pagodaSerpentineNature" : {
+				"type" : "retreat-town:serpentineNature",
+				"val" : 1
+			}
+		}
+	},
+	"naga-town:nagalv5" : {
+		"abilities" : {
+			"pagodaSerpentineNature" : {
+				"type" : "retreat-town:serpentineNature",
+				"val" : 1
+			}
+		}
+	},
+	"naga-town:nagalv5up" : {
+		"abilities" : {
+			"pagodaSerpentineNature" : {
+				"type" : "retreat-town:serpentineNature",
+				"val" : 1
+			}
+		}
+	},
+	"naga-town:nagalv5th1" : {
+		"abilities" : {
+			"pagodaSerpentineNature" : {
+				"type" : "retreat-town:serpentineNature",
+				"val" : 1
+			}
+		}
+	},
+	"naga-town:nagalv5th2" : {
+		"abilities" : {
+			"pagodaSerpentineNature" : {
+				"type" : "retreat-town:serpentineNature",
+				"val" : 1
+			}
+		}
+	}
 }

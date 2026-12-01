@@ -1,58 +1,58 @@
 {
-  "amSnakeGrasper": {
-    "abilities": {
-      "pagodaSerpentineNature": {
-        "type": "retreat-town:serpentineNature",
-        "val": 1
-      }
-    }
-  },
-  "amSnakeBearer": {
-    "abilities": {
-      "pagodaSerpentineNature": {
-        "type": "retreat-town:serpentineNature",
-        "val": 1
-      }
-    }
-  },
-  "amJiuYing": {
-    "abilities": {
-      "pagodaSerpentineNature": {
-        "type": "retreat-town:serpentineNature",
-        "val": 1
-      }
-    }
-  },
-  "core:medusa": {
-    "abilities": {
-      "pagodaSerpentineNature": {
-        "type": "retreat-town:serpentineNature",
-        "val": 1
-      }
-    }
-  },
-  "core:medusaQueen": {
-    "abilities": {
-      "pagodaSerpentineNature": {
-        "type": "retreat-town:serpentineNature",
-        "val": 1
-      }
-    }
-  },
-  "core:naga": {
-    "abilities": {
-      "pagodaSerpentineNature": {
-        "type": "retreat-town:serpentineNature",
-        "val": 1
-      }
-    }
-  },
-  "core:nagaQueen": {
-    "abilities": {
-      "pagodaSerpentineNature": {
-        "type": "retreat-town:serpentineNature",
-        "val": 1
-      }
-    }
-  }
+	"amSnakeGrasper" : {
+		"abilities" : {
+			"pagodaSerpentineNature" : {
+				"type" : "retreat-town:serpentineNature",
+				"val" : 1
+			}
+		}
+	},
+	"amSnakeBearer" : {
+		"abilities" : {
+			"pagodaSerpentineNature" : {
+				"type" : "retreat-town:serpentineNature",
+				"val" : 1
+			}
+		}
+	},
+	"amJiuYing" : {
+		"abilities" : {
+			"pagodaSerpentineNature" : {
+				"type" : "retreat-town:serpentineNature",
+				"val" : 1
+			}
+		}
+	},
+	"core:medusa" : {
+		"abilities" : {
+			"pagodaSerpentineNature" : {
+				"type" : "retreat-town:serpentineNature",
+				"val" : 1
+			}
+		}
+	},
+	"core:medusaQueen" : {
+		"abilities" : {
+			"pagodaSerpentineNature" : {
+				"type" : "retreat-town:serpentineNature",
+				"val" : 1
+			}
+		}
+	},
+	"core:naga" : {
+		"abilities" : {
+			"pagodaSerpentineNature" : {
+				"type" : "retreat-town:serpentineNature",
+				"val" : 1
+			}
+		}
+	},
+	"core:nagaQueen" : {
+		"abilities" : {
+			"pagodaSerpentineNature" : {
+				"type" : "retreat-town:serpentineNature",
+				"val" : 1
+			}
+		}
+	}
 }

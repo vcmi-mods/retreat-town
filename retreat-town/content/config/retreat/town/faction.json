@@ -1,24 +1,26 @@
 {
-	"retreat": {
-		"alignment": "good",
-		"boat": "boatCastle",
-		"creatureBackground": {
-			"120px": "retreat/creature-bg-120px",
-			"130px": "retreat/creature-bg-130px"
+	"retreat" : {
+		"alignment" : "good",
+		"boat" : "boatCastle",
+		"creatureBackground" : {
+			"120px" : "retreat/creature-bg-120px",
+			"130px" : "retreat/creature-bg-130px"
 		},
-		"name": "Pagoda",
-		"nativeTerrain": ["grass"],
-		"town": {
-			"musicTheme": [
+		"name" : "Pagoda",
+		"nativeTerrain" : [
+			"grass"
+		],
+		"town" : {
+			"musicTheme" : [
 				"music/retreat/theme"
 			],
-			"defaultTavern": 5,
-			"tavernVideo": "TAVERN.BIK",
-			"guildBackground": "TPMAGE.bmp",
-			"townBackground": "retreat/town-screen/background",
-			"guildWindow": "retreat/town-screen/mage-guild",
-			"hallBackground": "TPTHBKFR.BMP",
-			"hallSlots": [
+			"defaultTavern" : 5,
+			"tavernVideo" : "TAVERN.BIK",
+			"guildBackground" : "TPMAGE.bmp",
+			"townBackground" : "retreat/town-screen/background",
+			"guildWindow" : "retreat/town-screen/mage-guild",
+			"hallBackground" : "TPTHBKFR.BMP",
+			"hallSlots" : [
 				[
 					[
 						"villageHall",
@@ -107,7 +109,7 @@
 					]
 				]
 			],
-			"creatures": [
+			"creatures" : [
 				[
 					"amHuluLeaf",
 					"amHuluFlower",
@@ -144,38 +146,38 @@
 					"amYingLong"
 				]
 			],
-			"horde": [
+			"horde" : [
 				0,
 				1
 			],
-			"moatAbility": "castleMoat",
-			"mageGuild": 5,
-			"buildingsIcons": "retreat/town-hall.def",
-			"icons": {
-				"village": {
-					"normal": {
-						"small": "retreat/icons/hall-small.bmp",
-						"large": "retreat/icons/hall-big.bmp"
+			"moatAbility" : "castleMoat",
+			"mageGuild" : 5,
+			"buildingsIcons" : "retreat/town-hall.def",
+			"icons" : {
+				"village" : {
+					"normal" : {
+						"small" : "retreat/icons/hall-small.bmp",
+						"large" : "retreat/icons/hall-big.bmp"
 					},
-					"built": {
-						"small": "retreat/icons/hall-builded-small.bmp",
-						"large": "retreat/icons/hall-builded-big.bmp"
+					"built" : {
+						"small" : "retreat/icons/hall-builded-small.bmp",
+						"large" : "retreat/icons/hall-builded-big.bmp"
 					}
 				},
-				"fort": {
-					"normal": {
-						"small": "retreat/icons/fort-small.bmp",
-						"large": "retreat/icons/fort-big.bmp"
+				"fort" : {
+					"normal" : {
+						"small" : "retreat/icons/fort-small.bmp",
+						"large" : "retreat/icons/fort-big.bmp"
 					},
-					"built": {
-						"small": "retreat/icons/fort-builded-small.bmp",
-						"large": "retreat/icons/fort-builded-big.bmp"
+					"built" : {
+						"small" : "retreat/icons/fort-builded-small.bmp",
+						"large" : "retreat/icons/fort-builded-big.bmp"
 					}
 				}
 			},
-			"mapObject": {
-				"filters": {
-					"castle": [
+			"mapObject" : {
+				"filters" : {
+					"castle" : [
 						"allOf",
 						[
 							"castle"
@@ -187,7 +189,7 @@
 							]
 						]
 					],
-					"citadel": [
+					"citadel" : [
 						"allOf",
 						[
 							"citadel"
@@ -199,7 +201,7 @@
 							]
 						]
 					],
-					"fort": [
+					"fort" : [
 						"allOf",
 						[
 							"fort"
@@ -212,25 +214,25 @@
 						]
 					]
 				},
-				"templates": {
-					"capitol": {
-						"animation": "retreat/adventure-map/town-capitol.def"
+				"templates" : {
+					"capitol" : {
+						"animation" : "retreat/adventure-map/town-capitol.def"
 					},
-					"castle": {
-						"animation": "retreat/adventure-map/town-castle.def"
+					"castle" : {
+						"animation" : "retreat/adventure-map/town-castle.def"
 					},
-					"citadel": {
-						"animation": "retreat/adventure-map/town-citadel.def"
+					"citadel" : {
+						"animation" : "retreat/adventure-map/town-citadel.def"
 					},
-					"fort": {
-						"animation": "retreat/adventure-map/town-fort.def"
+					"fort" : {
+						"animation" : "retreat/adventure-map/town-fort.def"
 					},
-					"village": {
-						"animation": "retreat/adventure-map/town-village.def"
+					"village" : {
+						"animation" : "retreat/adventure-map/town-village.def"
 					}
 				}
 			},
-			"names": [
+			"names" : [
 				"Yu Zhou",
 				"Feng Du",
 				"Tai Shan",
@@ -248,27 +250,27 @@
 				"Tu Shan",
 				"Hulu Valley"
 			],
-			"tavern": {
-				"knight": 4,
-				"cleric": 4,
-				"ranger": 4,
-				"druid": 4,
-				"alchemist": 4,
-				"wizard": 4,
-				"demoniac": 2,
-				"heretic": 2,
-				"deathknight": 2,
-				"necromancer": 2,
-				"warlock": 2,
-				"overlord": 2,
-				"barbarian": 3,
-				"battlemage": 3,
-				"beastmaster": 3,
-				"witch": 3,
-				"planeswalker": 3,
-				"elementalist": 3,
-				"vanguard": 5,
-				"yingYanMaster": 5
+			"tavern" : {
+				"knight" : 4,
+				"cleric" : 4,
+				"ranger" : 4,
+				"druid" : 4,
+				"alchemist" : 4,
+				"wizard" : 4,
+				"demoniac" : 2,
+				"heretic" : 2,
+				"deathknight" : 2,
+				"necromancer" : 2,
+				"warlock" : 2,
+				"overlord" : 2,
+				"barbarian" : 3,
+				"battlemage" : 3,
+				"beastmaster" : 3,
+				"witch" : 3,
+				"planeswalker" : 3,
+				"elementalist" : 3,
+				"vanguard" : 5,
+				"yingYanMaster" : 5
 			}
 		}
 	}

@@ -1,12 +1,12 @@
 {
-  "retreat-town:amJadeDragon": {
-    "abilities": {
-      "canFly": {
-        "icon": "bonuses/e_fly_levitate.png"
-      },
-      "twohexattackbreath": {
-        "icon": "bonuses/e_breath_jade.png"
-      }
-    }
-  }
+	"retreat-town:amJadeDragon" : {
+		"abilities" : {
+			"canFly" : {
+				"icon" : "bonuses/e_fly_levitate.png"
+			},
+			"twohexattackbreath" : {
+				"icon" : "bonuses/e_breath_jade.png"
+			}
+		}
+	}
 }

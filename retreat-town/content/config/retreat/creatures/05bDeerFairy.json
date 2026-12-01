@@ -1,93 +1,93 @@
 {
-  "amDeerFairy": {
-    "name": {
-      "plural": "Deer Fairies",
-      "singular": "Deer Fairy"
-    },
-    "advMapAmount": {
-      "max": 12,
-      "min": 8
-    },
-    "faction": "retreat",
-    "aiValue": 985,
-    "attack": 13,
-    "shots": 0,
-    "cost": {
-      "gold": 550
-    },
-    "damage": {
-      "max": 20,
-      "min": 16
-    },
-    "defense": 9,
-    "fightValue": 855,
-    "graphics": {
-      "animation": "retreat/battle/CR208.def",
-      "animationTime": {
-        "attack": 1,
-        "idle": 10,
-        "walk": 1
-      },
-      "map": "retreat/map/AVW208.def",
-      "iconSmall": "retreat/iconsSmall/CPrS208.bmp",
-      "iconLarge": "retreat/iconsBig/CPrL208.bmp",
-      "timeBetweenFidgets": 1,
-      "missile": {
-        "attackClimaxFrame": 4,
-        "projectile": "Phalf.DEF",
-        "offset": {
-          "upperX": 60,
-          "upperY": -80,
-          "middleX": 60,
-          "middleY": -80,
-          "lowerX": 60,
-          "lowerY": -80
-        },
-        "frameAngles": [
-          90,
-          72,
-          45,
-          27,
-          0,
-          -27,
-          -45,
-          -72,
-          -90,
-          0,
-          0,
-          0
-        ]
-      }
-    },
-    "doubleWide": true,
-    "growth": 3,
-    "hitPoints": 55,
-    "level": 5,
-    "upgrades": [
-      "amJueRu"
-    ],
-    "sound": {
-      "attack": "retreat/S207ATTK.wav",
-      "defend": "retreat/S207DFND.wav",
-      "killed": "retreat/S207KILL.wav",
-      "move": "retreat/S207MOVE.wav",
-      "shoot": "retreat/S207SHOT.wav",
-      "wince": "retreat/S207WNCE.wav"
-    },
-    "speed": 8,
-    "abilities": {
-      "madness": {
-        "type": "COMBAT_EVENT_TRIGGER",
-        "subtype": "deerMadness",
-        "val": 1,
-        "icon": "bonuses/pagodaDeerMadness.png"
-      },
-      "purifyingSacrifice": {
-        "type": "COMBAT_EVENT_TRIGGER",
-        "subtype": "deerSacrifice",
-        "val": 1,
-        "icon": "bonuses/pagodaDeerSacrifice.png"
-      }
-    }
-  }
+	"amDeerFairy" : {
+		"name" : {
+			"plural" : "Deer Fairies",
+			"singular" : "Deer Fairy"
+		},
+		"advMapAmount" : {
+			"max" : 12,
+			"min" : 8
+		},
+		"faction" : "retreat",
+		"aiValue" : 985,
+		"attack" : 13,
+		"shots" : 0,
+		"cost" : {
+			"gold" : 550
+		},
+		"damage" : {
+			"max" : 20,
+			"min" : 16
+		},
+		"defense" : 9,
+		"fightValue" : 855,
+		"graphics" : {
+			"animation" : "retreat/battle/CR208.def",
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
+			},
+			"map" : "retreat/map/AVW208.def",
+			"iconSmall" : "retreat/iconsSmall/CPrS208.bmp",
+			"iconLarge" : "retreat/iconsBig/CPrL208.bmp",
+			"timeBetweenFidgets" : 1,
+			"missile" : {
+				"attackClimaxFrame" : 4,
+				"projectile" : "Phalf.DEF",
+				"offset" : {
+					"upperX" : 60,
+					"upperY" : -80,
+					"middleX" : 60,
+					"middleY" : -80,
+					"lowerX" : 60,
+					"lowerY" : -80
+				},
+				"frameAngles" : [
+					90,
+					72,
+					45,
+					27,
+					0,
+					-27,
+					-45,
+					-72,
+					-90,
+					0,
+					0,
+					0
+				]
+			}
+		},
+		"doubleWide" : true,
+		"growth" : 3,
+		"hitPoints" : 55,
+		"level" : 5,
+		"upgrades" : [
+			"amJueRu"
+		],
+		"sound" : {
+			"attack" : "retreat/S207ATTK.wav",
+			"defend" : "retreat/S207DFND.wav",
+			"killed" : "retreat/S207KILL.wav",
+			"move" : "retreat/S207MOVE.wav",
+			"shoot" : "retreat/S207SHOT.wav",
+			"wince" : "retreat/S207WNCE.wav"
+		},
+		"speed" : 8,
+		"abilities" : {
+			"madness" : {
+				"type" : "COMBAT_EVENT_TRIGGER",
+				"subtype" : "deerMadness",
+				"val" : 1,
+				"icon" : "bonuses/pagodaDeerMadness.png"
+			},
+			"purifyingSacrifice" : {
+				"type" : "COMBAT_EVENT_TRIGGER",
+				"subtype" : "deerSacrifice",
+				"val" : 1,
+				"icon" : "bonuses/pagodaDeerSacrifice.png"
+			}
+		}
+	}
 }

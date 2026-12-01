@@ -1,106 +1,106 @@
 {
-  "ascension": {
-    "name": "Ascension",
-    "type": "adventure",
-    "school": {
-      "air": true
-    },
-    "level": 5,
-    "power": 0,
-    "defaultGainChance": 0,
-    "gainChance": {},
-    "targetType": "NO_TARGET",
-    "flags": {
-      "special": true,
-      "indifferent": true
-    },
-    "levels": {
-      "none": {
-        "cost": 15,
-        "power": 0,
-        "range": "0",
-        "description": "Allows flight for the rest of the day. Movement penalty: 40%. Once per day. Does not restore movement points.",
-        "adventureEffect": {
-          "type": "generic",
-          "castsPerDay": 1,
-          "castsPerDayXL": 1,
-          "bonuses": {
-            "fly": {
-              "type": "FLYING_MOVEMENT",
-              "duration": "ONE_DAY",
-              "val": 40,
-              "valueType": "AT_MOST"
-            }
-          }
-        }
-      },
-      "basic": {
-        "cost": 15,
-        "power": 0,
-        "range": "0",
-        "description": "Allows flight for the rest of the day. Movement penalty: 40%. Once per day. Does not restore movement points.",
-        "adventureEffect": {
-          "type": "generic",
-          "castsPerDay": 1,
-          "castsPerDayXL": 1,
-          "bonuses": {
-            "fly": {
-              "type": "FLYING_MOVEMENT",
-              "duration": "ONE_DAY",
-              "val": 40,
-              "valueType": "AT_MOST"
-            }
-          }
-        }
-      },
-      "advanced": {
-        "cost": 15,
-        "power": 0,
-        "range": "0",
-        "description": "Allows flight for the rest of the day. Movement penalty: 20%. Once per day. Does not restore movement points.",
-        "adventureEffect": {
-          "type": "generic",
-          "castsPerDay": 1,
-          "castsPerDayXL": 1,
-          "bonuses": {
-            "fly": {
-              "type": "FLYING_MOVEMENT",
-              "duration": "ONE_DAY",
-              "val": 20,
-              "valueType": "AT_MOST"
-            }
-          }
-        }
-      },
-      "expert": {
-        "cost": 15,
-        "power": 0,
-        "range": "0",
-        "description": "Allows flight for the rest of the day. Movement penalty: 0%. Once per day. Does not restore movement points.",
-        "adventureEffect": {
-          "type": "generic",
-          "castsPerDay": 1,
-          "castsPerDayXL": 1,
-          "bonuses": {
-            "fly": {
-              "type": "FLYING_MOVEMENT",
-              "duration": "ONE_DAY",
-              "val": 0,
-              "valueType": "AT_MOST"
-            }
-          }
-        }
-      }
-    },
-    "sounds": {
-      "cast": "FLYSPELL"
-    },
-    "graphics": {
-      "iconBook": "retreat/heroes/xiaoQing/spec-large.png",
-      "iconScroll": "retreat/heroes/xiaoQing/spec-large.png",
-      "iconEffect": "retreat/heroes/xiaoQing/spec-large.png",
-      "iconImmune": "retreat/heroes/xiaoQing/spec-large.png",
-      "iconScenarioBonus": "retreat/heroes/xiaoQing/spec-large.png"
-    }
-  }
+	"ascension" : {
+		"name" : "Ascension",
+		"type" : "adventure",
+		"school" : {
+			"air" : true
+		},
+		"level" : 5,
+		"power" : 0,
+		"defaultGainChance" : 0,
+		"gainChance" : {},
+		"targetType" : "NO_TARGET",
+		"flags" : {
+			"special" : true,
+			"indifferent" : true
+		},
+		"levels" : {
+			"none" : {
+				"cost" : 15,
+				"power" : 0,
+				"range" : "0",
+				"description" : "Allows flight for the rest of the day. Movement penalty: 40%. Once per day. Does not restore movement points.",
+				"adventureEffect" : {
+					"type" : "generic",
+					"castsPerDay" : 1,
+					"castsPerDayXL" : 1,
+					"bonuses" : {
+						"fly" : {
+							"type" : "FLYING_MOVEMENT",
+							"duration" : "ONE_DAY",
+							"val" : 40,
+							"valueType" : "AT_MOST"
+						}
+					}
+				}
+			},
+			"basic" : {
+				"cost" : 15,
+				"power" : 0,
+				"range" : "0",
+				"description" : "Allows flight for the rest of the day. Movement penalty: 40%. Once per day. Does not restore movement points.",
+				"adventureEffect" : {
+					"type" : "generic",
+					"castsPerDay" : 1,
+					"castsPerDayXL" : 1,
+					"bonuses" : {
+						"fly" : {
+							"type" : "FLYING_MOVEMENT",
+							"duration" : "ONE_DAY",
+							"val" : 40,
+							"valueType" : "AT_MOST"
+						}
+					}
+				}
+			},
+			"advanced" : {
+				"cost" : 15,
+				"power" : 0,
+				"range" : "0",
+				"description" : "Allows flight for the rest of the day. Movement penalty: 20%. Once per day. Does not restore movement points.",
+				"adventureEffect" : {
+					"type" : "generic",
+					"castsPerDay" : 1,
+					"castsPerDayXL" : 1,
+					"bonuses" : {
+						"fly" : {
+							"type" : "FLYING_MOVEMENT",
+							"duration" : "ONE_DAY",
+							"val" : 20,
+							"valueType" : "AT_MOST"
+						}
+					}
+				}
+			},
+			"expert" : {
+				"cost" : 15,
+				"power" : 0,
+				"range" : "0",
+				"description" : "Allows flight for the rest of the day. Movement penalty: 0%. Once per day. Does not restore movement points.",
+				"adventureEffect" : {
+					"type" : "generic",
+					"castsPerDay" : 1,
+					"castsPerDayXL" : 1,
+					"bonuses" : {
+						"fly" : {
+							"type" : "FLYING_MOVEMENT",
+							"duration" : "ONE_DAY",
+							"val" : 0,
+							"valueType" : "AT_MOST"
+						}
+					}
+				}
+			}
+		},
+		"sounds" : {
+			"cast" : "FLYSPELL"
+		},
+		"graphics" : {
+			"iconBook" : "retreat/heroes/xiaoQing/spec-large.png",
+			"iconScroll" : "retreat/heroes/xiaoQing/spec-large.png",
+			"iconEffect" : "retreat/heroes/xiaoQing/spec-large.png",
+			"iconImmune" : "retreat/heroes/xiaoQing/spec-large.png",
+			"iconScenarioBonus" : "retreat/heroes/xiaoQing/spec-large.png"
+		}
+	}
 }

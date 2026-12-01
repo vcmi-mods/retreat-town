@@ -1,101 +1,101 @@
 {
-  "amYingLong": {
-    "name": {
-      "plural": "Ying Longs",
-      "singular": "Ying Long"
-    },
-    "advMapAmount": {
-      "max": 5,
-      "min": 2
-    },
-    "faction": "retreat",
-    "aiValue": 19000,
-    "attack": 30,
-    "cost": {
-      "gold": 9000,
-      "gems": 3
-    },
-    "damage": {
-      "max": 70,
-      "min": 50
-    },
-    "defense": 35,
-    "fightValue": 13700,
-    "graphics": {
-      "animation": "retreat/battle/CR198.def",
-      "animationTime": {
-        "attack": 1,
-        "idle": 10,
-        "walk": 1
-      },
-      "map": "retreat/map/AVW198.def",
-      "iconSmall": "retreat/iconsSmall/CPrS198.bmp",
-      "iconLarge": "retreat/iconsBig/CPrL198.bmp",
-      "timeBetweenFidgets": 1
-    },
-    "doubleWide": true,
-    "growth": 1,
-    "hitPoints": 450,
-    "level": 7,
-    "sound": {
-      "attack": "retreat/S211ATTK.wav",
-      "defend": "retreat/S211DFND.wav",
-      "killed": "retreat/S211KILL.wav",
-      "move": "retreat/S211MOVE.wav",
-      "wince": "retreat/S211WNCE.wav"
-    },
-    "speed": 17,
-    "abilities": {
-      "basicSlayer": {
-        "type": "KING",
-        "val": 0,
-        "valueType": "ADDITIVE_VALUE"
-      },
-      "dragon": {
-        "type": "DRAGON_NATURE"
-      },
-      "canFly": {
-        "type": "FLYING"
-      },
-      "twohexattackbreath": {
-        "type": "TWO_HEX_ATTACK_BREATH"
-      },
-      "dragonFury": {
-        "type": "ADDITIONAL_ATTACK",
-        "val": 1,
-        "effectRange": "ONLY_MELEE_FIGHT",
-        "limiters": [
-          {
-            "type": "HAS_ANOTHER_BONUS_LIMITER",
-            "bonusType": "ATTACKS_NEAREST_CREATURE"
-          }
-        ],
-        "description": "{Dragon Fury}\n+1 melee attack\nwhile berserk.",
-        "icon": "bonuses/pagodaDragonFury.png"
-      },
-      "waterImmunity": {
-        "type": "NEGATIVE_EFFECTS_IMMUNITY",
-        "subtype": "water"
-      },
-      "earthImmunity": {
-        "type": "NEGATIVE_EFFECTS_IMMUNITY",
-        "subtype": "earth"
-      },
-      "fearless": {
-        "type": "FEARFUL",
-        "val": 0,
-        "valueType": "AT_MOST"
-      },
-      "dragonVitality": {
-        "type": "COMBAT_EVENT_TRIGGER",
-        "subtype": "dragonVitality",
-        "val": 1,
-        "icon": "bonuses/pagodaDragonVitality.png"
-      },
-      "dragonSkeleton": {
-        "type": "SKELETON_TRANSFORMER_TARGET",
-        "subtype": "boneDragon"
-      }
-    }
-  }
+	"amYingLong" : {
+		"name" : {
+			"plural" : "Ying Longs",
+			"singular" : "Ying Long"
+		},
+		"advMapAmount" : {
+			"max" : 5,
+			"min" : 2
+		},
+		"faction" : "retreat",
+		"aiValue" : 19000,
+		"attack" : 30,
+		"cost" : {
+			"gold" : 9000,
+			"gems" : 3
+		},
+		"damage" : {
+			"max" : 70,
+			"min" : 50
+		},
+		"defense" : 35,
+		"fightValue" : 13700,
+		"graphics" : {
+			"animation" : "retreat/battle/CR198.def",
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
+			},
+			"map" : "retreat/map/AVW198.def",
+			"iconSmall" : "retreat/iconsSmall/CPrS198.bmp",
+			"iconLarge" : "retreat/iconsBig/CPrL198.bmp",
+			"timeBetweenFidgets" : 1
+		},
+		"doubleWide" : true,
+		"growth" : 1,
+		"hitPoints" : 450,
+		"level" : 7,
+		"sound" : {
+			"attack" : "retreat/S211ATTK.wav",
+			"defend" : "retreat/S211DFND.wav",
+			"killed" : "retreat/S211KILL.wav",
+			"move" : "retreat/S211MOVE.wav",
+			"wince" : "retreat/S211WNCE.wav"
+		},
+		"speed" : 17,
+		"abilities" : {
+			"basicSlayer" : {
+				"type" : "KING",
+				"val" : 0,
+				"valueType" : "ADDITIVE_VALUE"
+			},
+			"dragon" : {
+				"type" : "DRAGON_NATURE"
+			},
+			"canFly" : {
+				"type" : "FLYING"
+			},
+			"twohexattackbreath" : {
+				"type" : "TWO_HEX_ATTACK_BREATH"
+			},
+			"dragonFury" : {
+				"type" : "ADDITIONAL_ATTACK",
+				"val" : 1,
+				"effectRange" : "ONLY_MELEE_FIGHT",
+				"limiters" : [
+					{
+						"type" : "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType" : "ATTACKS_NEAREST_CREATURE"
+					}
+				],
+				"description" : "{Dragon Fury}\n+1 melee attack\nwhile berserk.",
+				"icon" : "bonuses/pagodaDragonFury.png"
+			},
+			"waterImmunity" : {
+				"type" : "NEGATIVE_EFFECTS_IMMUNITY",
+				"subtype" : "water"
+			},
+			"earthImmunity" : {
+				"type" : "NEGATIVE_EFFECTS_IMMUNITY",
+				"subtype" : "earth"
+			},
+			"fearless" : {
+				"type" : "FEARFUL",
+				"val" : 0,
+				"valueType" : "AT_MOST"
+			},
+			"dragonVitality" : {
+				"type" : "COMBAT_EVENT_TRIGGER",
+				"subtype" : "dragonVitality",
+				"val" : 1,
+				"icon" : "bonuses/pagodaDragonVitality.png"
+			},
+			"dragonSkeleton" : {
+				"type" : "SKELETON_TRANSFORMER_TARGET",
+				"subtype" : "boneDragon"
+			}
+		}
+	}
 }

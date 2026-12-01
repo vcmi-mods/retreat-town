@@ -1,61 +1,61 @@
 {
-  "05lvMu": {
-    "class": "vanguard",
-    "female": true,
-    "texts": {
-      "name": "Lv Mu",
-      "biography": "Lv Mu is a giant snake and possesses the ability to control the mind of all breeds of snakes.",
-      "specialty": {
-        "description": "Snake Graspers, Snake Bearers and Jiu Yings gain +1 Speed and a 5% bonus to base Attack and Defense for every 6 full hero levels. Snake Ancestor: allied creatures of serpentine ancestry always have at least +1 morale, unless unaffected by morale.",
-        "tooltip": "Creature Bonus: Snake Graspers",
-        "name": "Snake Graspers"
-      }
-    },
-    "images": {
-      "specialtySmall": "retreat/heroes/lvMu/spec-small",
-      "specialtyLarge": "retreat/heroes/lvMu/spec-large",
-      "large": "retreat/heroes/lvMu/HPL005PL",
-      "small": "retreat/heroes/lvMu/HPS005PL"
-    },
-    "army": [
-      {
-        "creature": "amHuluLeaf",
-        "min": 15,
-        "max": 25
-      },
-      {
-        "creature": "amMonkey",
-        "min": 5,
-        "max": 7
-      },
-      {
-        "creature": "amCultivator",
-        "min": 3,
-        "max": 4
-      }
-    ],
-    "skills": [
-      {
-        "level": "advanced",
-        "skill": "resistance"
-      }
-    ],
-    "specialty": {
-      "creature": "amSnakeGrasper",
-      "bonuses": {
-        "snakeAncestor0": {
-          "type": "MORALE",
-          "val": 1,
-          "valueType": "AT_LEAST",
-          "limiters": [
-            {
-              "type": "HAS_ANOTHER_BONUS_LIMITER",
-              "bonusType": "retreat-town:serpentineNature",
-              "bonusSourceType": "CREATURE_ABILITY"
-            }
-          ]
-        }
-      }
-    }
-  }
+	"05lvMu" : {
+		"class" : "vanguard",
+		"female" : true,
+		"texts" : {
+			"name" : "Lv Mu",
+			"biography" : "Lv Mu is a giant snake and possesses the ability to control the mind of all breeds of snakes.",
+			"specialty" : {
+				"description" : "Snake Graspers, Snake Bearers and Jiu Yings gain +1 Speed and a 5% bonus to base Attack and Defense for every 6 full hero levels. Snake Ancestor: allied creatures of serpentine ancestry always have at least +1 morale, unless unaffected by morale.",
+				"tooltip" : "Creature Bonus: Snake Graspers",
+				"name" : "Snake Graspers"
+			}
+		},
+		"images" : {
+			"specialtySmall" : "retreat/heroes/lvMu/spec-small",
+			"specialtyLarge" : "retreat/heroes/lvMu/spec-large",
+			"large" : "retreat/heroes/lvMu/HPL005PL",
+			"small" : "retreat/heroes/lvMu/HPS005PL"
+		},
+		"army" : [
+			{
+				"creature" : "amHuluLeaf",
+				"min" : 15,
+				"max" : 25
+			},
+			{
+				"creature" : "amMonkey",
+				"min" : 5,
+				"max" : 7
+			},
+			{
+				"creature" : "amCultivator",
+				"min" : 3,
+				"max" : 4
+			}
+		],
+		"skills" : [
+			{
+				"level" : "advanced",
+				"skill" : "resistance"
+			}
+		],
+		"specialty" : {
+			"creature" : "amSnakeGrasper",
+			"bonuses" : {
+				"snakeAncestor0" : {
+					"type" : "MORALE",
+					"val" : 1,
+					"valueType" : "AT_LEAST",
+					"limiters" : [
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "retreat-town:serpentineNature",
+							"bonusSourceType" : "CREATURE_ABILITY"
+						}
+					]
+				}
+			}
+		}
+	}
 }

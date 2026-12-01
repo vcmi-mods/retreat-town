@@ -1,9 +1,9 @@
 {
-  "retreat-town:amGoldenCoreCultivator": {
-    "abilities": {
-      "canFly": {
-        "icon": "bonuses/e_fly_levitate.png"
-      }
-    }
-  }
+	"retreat-town:amGoldenCoreCultivator" : {
+		"abilities" : {
+			"canFly" : {
+				"icon" : "bonuses/e_fly_levitate.png"
+			}
+		}
+	}
 }

@@ -1,31 +1,31 @@
 {
-	"huluPixieSummon": {
-		"implements": "combatEvent",
-		"script": "combat/pagodaPixieSummon",
-		"patches": [],
-		"priority": 100,
-		"stringRegistrations": [
+	"huluPixieSummon" : {
+		"implements" : "combatEvent",
+		"script" : "combat/pagodaPixieSummon",
+		"patches" : [],
+		"priority" : 100,
+		"stringRegistrations" : [
 			"messageSingular",
 			"messagePlural"
 		],
-		"schema": {
-			"type": "object",
-			"properties": {
-				"creature": {
-					"type": "string"
+		"schema" : {
+			"type" : "object",
+			"properties" : {
+				"creature" : {
+					"type" : "string"
 				},
-				"interval": {
-					"type": "integer"
+				"interval" : {
+					"type" : "integer"
 				},
-				"messageSingular": {
-					"type": "string"
+				"messageSingular" : {
+					"type" : "string"
 				},
-				"messagePlural": {
-					"type": "string"
+				"messagePlural" : {
+					"type" : "string"
 				}
 			},
-			"additionalProperties": false
+			"additionalProperties" : false
 		},
-		"description": "{Pixie Summoning}\nSummons ${val}% Pixies\nrounds 2, 6, 10, ...\nNeeds a free adjacent hex."
+		"description" : "{Pixie Summoning}\nSummons ${val}% Pixies\nrounds 2, 6, 10, ...\nNeeds a free adjacent hex."
 	}
 }

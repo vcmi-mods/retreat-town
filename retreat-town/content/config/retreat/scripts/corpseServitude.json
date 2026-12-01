@@ -1,14 +1,14 @@
 {
-  "corpseServitude": {
-    "implements": "combatEvent",
-    "script": "combat/pagodaCorpseServitude",
-    "patches": [],
-    "priority": 1000,
-    "schema": {
-      "type": "object",
-      "properties": {},
-      "additionalProperties": false
-    },
-    "description": "{Corpse Servitude}\nA slain living enemy stack may be raised as a temporary undead servant."
-  }
+	"corpseServitude" : {
+		"implements" : "combatEvent",
+		"script" : "combat/pagodaCorpseServitude",
+		"patches" : [],
+		"priority" : 1000,
+		"schema" : {
+			"type" : "object",
+			"properties" : {},
+			"additionalProperties" : false
+		},
+		"description" : "{Corpse Servitude}\nA slain living enemy stack may be raised as a temporary undead servant."
+	}
 }

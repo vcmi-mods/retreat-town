@@ -1,61 +1,61 @@
 {
-  "11mengDie": {
-    "class": "yingYanMaster",
-    "female": true,
-    "texts": {
-      "name": "Meng Die",
-      "biography": "Meng Die was Ding Chan's wife. Soaked with sorrow and hate after his leave, she has locked herself in the study of corpse magics.",
-      "specialty": {
-        "name": "Butterfly Dance",
-        "tooltip": "Butterfly Dance",
-        "description": "Meng Die releases up to three butterflies at the start of each battle round, with a total number equal to her hero level. Each strikes a random active enemy stack for damage equal to twice the sum of her four primary skills. Surviving eligible shooters may suffer Forgetfulness for one round."
-      }
-    },
-    "images": {
-      "specialtySmall": "retreat/heroes/mengDie/spec-small",
-      "specialtyLarge": "retreat/heroes/mengDie/spec-large",
-      "large": "retreat/heroes/mengDie/HPL002EL",
-      "small": "retreat/heroes/mengDie/HPS002EL"
-    },
-    "spellbook": [
-      "sorrow"
-    ],
-    "army": [
-      {
-        "creature": "amHuluLeaf",
-        "min": 15,
-        "max": 25
-      },
-      {
-        "creature": "amMonkey",
-        "min": 5,
-        "max": 7
-      },
-      {
-        "creature": "amCultivator",
-        "min": 3,
-        "max": 4
-      }
-    ],
-    "skills": [
-      {
-        "level": "basic",
-        "skill": "learning"
-      },
-      {
-        "level": "basic",
-        "skill": "wisdom"
-      }
-    ],
-    "specialty": {
-      "bonuses": {
-        "butterflyDance": {
-          "type": "COMBAT_EVENT_TRIGGER",
-          "subtype": "butterflyDance",
-          "val": 1,
-          "hidden": true
-        }
-      }
-    }
-  }
+	"11mengDie" : {
+		"class" : "yingYanMaster",
+		"female" : true,
+		"texts" : {
+			"name" : "Meng Die",
+			"biography" : "Meng Die was Ding Chan's wife. Soaked with sorrow and hate after his leave, she has locked herself in the study of corpse magics.",
+			"specialty" : {
+				"name" : "Butterfly Dance",
+				"tooltip" : "Butterfly Dance",
+				"description" : "Meng Die releases up to three butterflies at the start of each battle round, with a total number equal to her hero level. Each strikes a random active enemy stack for damage equal to twice the sum of her four primary skills. Surviving eligible shooters may suffer Forgetfulness for one round."
+			}
+		},
+		"images" : {
+			"specialtySmall" : "retreat/heroes/mengDie/spec-small",
+			"specialtyLarge" : "retreat/heroes/mengDie/spec-large",
+			"large" : "retreat/heroes/mengDie/HPL002EL",
+			"small" : "retreat/heroes/mengDie/HPS002EL"
+		},
+		"spellbook" : [
+			"sorrow"
+		],
+		"army" : [
+			{
+				"creature" : "amHuluLeaf",
+				"min" : 15,
+				"max" : 25
+			},
+			{
+				"creature" : "amMonkey",
+				"min" : 5,
+				"max" : 7
+			},
+			{
+				"creature" : "amCultivator",
+				"min" : 3,
+				"max" : 4
+			}
+		],
+		"skills" : [
+			{
+				"level" : "basic",
+				"skill" : "learning"
+			},
+			{
+				"level" : "basic",
+				"skill" : "wisdom"
+			}
+		],
+		"specialty" : {
+			"bonuses" : {
+				"butterflyDance" : {
+					"type" : "COMBAT_EVENT_TRIGGER",
+					"subtype" : "butterflyDance",
+					"val" : 1,
+					"hidden" : true
+				}
+			}
+		}
+	}
 }

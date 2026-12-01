@@ -1,107 +1,107 @@
 {
-  "07xiaoKui": {
-    "class": "vanguard",
-    "female": true,
-    "texts": {
-      "name": "Xiao Kui",
-      "biography": "Xiao Kui is a plant that has gained the human form. She is able to devour monsters to grow herself. As she grows, buds sprout out of her body. Once the buds mature and fall off her body, they become her familiars.",
-      "specialty": {
-        "name": "Five Ghosts",
-        "tooltip": "Five Ghosts and Soul Reaper Training",
-        "description": "Summons up to five temporary ghost familiars at the start of combat. Each gains +5 Health and +1 Attack, Defense and minimum and maximum Damage every five hero levels after level 1, and again whenever it destroys a qualifying enemy stack for the first time in that battle. Can train Cultivators, Sword Cultivators, Dhuta Walkers and Dhuta Seekers into Soul Reapers for the difference in recruitment cost."
-      }
-    },
-    "images": {
-      "specialtySmall": "retreat/heroes/xiaoKui/spec-small",
-      "specialtyLarge": "retreat/heroes/xiaoKui/spec-large",
-      "large": "retreat/heroes/xiaoKui/HPL006PL",
-      "small": "retreat/heroes/xiaoKui/HPS006PL"
-    },
-    "army": [
-      {
-        "creature": "amHuluLeaf",
-        "min": 15,
-        "max": 25
-      },
-      {
-        "creature": "amMonkey",
-        "min": 5,
-        "max": 7
-      },
-      {
-        "creature": "amCultivator",
-        "min": 3,
-        "max": 4
-      }
-    ],
-    "skills": [
-      {
-        "level": "basic",
-        "skill": "offence"
-      },
-      {
-        "level": "basic",
-        "skill": "armorer"
-      }
-    ],
-    "specialty": {
-      "bonuses": {
-        "cult": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "amSoulReaper",
-          "val": 0,
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "amCultivator",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "sword": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "amSoulReaper",
-          "val": 0,
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "amSwordCultivator",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "dhuta": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "amSoulReaper",
-          "val": 0,
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "amDhutaWalker",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "seeker": {
-          "type": "SPECIAL_UPGRADE",
-          "addInfo": "amSoulReaper",
-          "val": 0,
-          "limiters": [
-            {
-              "type": "CREATURE_TYPE_LIMITER",
-              "creature": "amDhutaSeeker",
-              "includeUpgrades": false
-            }
-          ]
-        },
-        "fiveGhosts": {
-          "type": "COMBAT_EVENT_TRIGGER",
-          "subtype": "fiveGhosts",
-          "val": 1,
-          "updater": "TIMES_HERO_LEVEL",
-          "hidden": true
-        }
-      }
-    }
-  }
+	"07xiaoKui" : {
+		"class" : "vanguard",
+		"female" : true,
+		"texts" : {
+			"name" : "Xiao Kui",
+			"biography" : "Xiao Kui is a plant that has gained the human form. She is able to devour monsters to grow herself. As she grows, buds sprout out of her body. Once the buds mature and fall off her body, they become her familiars.",
+			"specialty" : {
+				"name" : "Five Ghosts",
+				"tooltip" : "Five Ghosts and Soul Reaper Training",
+				"description" : "Summons up to five temporary ghost familiars at the start of combat. Each gains +5 Health and +1 Attack, Defense and minimum and maximum Damage every five hero levels after level 1, and again whenever it destroys a qualifying enemy stack for the first time in that battle. Can train Cultivators, Sword Cultivators, Dhuta Walkers and Dhuta Seekers into Soul Reapers for the difference in recruitment cost."
+			}
+		},
+		"images" : {
+			"specialtySmall" : "retreat/heroes/xiaoKui/spec-small",
+			"specialtyLarge" : "retreat/heroes/xiaoKui/spec-large",
+			"large" : "retreat/heroes/xiaoKui/HPL006PL",
+			"small" : "retreat/heroes/xiaoKui/HPS006PL"
+		},
+		"army" : [
+			{
+				"creature" : "amHuluLeaf",
+				"min" : 15,
+				"max" : 25
+			},
+			{
+				"creature" : "amMonkey",
+				"min" : 5,
+				"max" : 7
+			},
+			{
+				"creature" : "amCultivator",
+				"min" : 3,
+				"max" : 4
+			}
+		],
+		"skills" : [
+			{
+				"level" : "basic",
+				"skill" : "offence"
+			},
+			{
+				"level" : "basic",
+				"skill" : "armorer"
+			}
+		],
+		"specialty" : {
+			"bonuses" : {
+				"cult" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "amSoulReaper",
+					"val" : 0,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "amCultivator",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"sword" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "amSoulReaper",
+					"val" : 0,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "amSwordCultivator",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"dhuta" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "amSoulReaper",
+					"val" : 0,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "amDhutaWalker",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"seeker" : {
+					"type" : "SPECIAL_UPGRADE",
+					"addInfo" : "amSoulReaper",
+					"val" : 0,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "amDhutaSeeker",
+							"includeUpgrades" : false
+						}
+					]
+				},
+				"fiveGhosts" : {
+					"type" : "COMBAT_EVENT_TRIGGER",
+					"subtype" : "fiveGhosts",
+					"val" : 1,
+					"updater" : "TIMES_HERO_LEVEL",
+					"hidden" : true
+				}
+			}
+		}
+	}
 }
