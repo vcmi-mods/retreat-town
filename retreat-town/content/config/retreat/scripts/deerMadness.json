@@ -1,0 +1,14 @@
+{
+  "deerMadness": {
+    "implements": "combatEvent",
+    "script": "combat/pagodaDeerMadness",
+    "patches": [],
+    "priority": 100,
+    "schema": {
+      "type": "object",
+      "properties": {},
+      "additionalProperties": false
+    },
+    "description": "{Madness}\nBerserks melee attackers\nif both stacks survive."
+  }
+}

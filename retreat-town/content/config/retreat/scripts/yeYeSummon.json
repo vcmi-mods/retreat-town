@@ -1,0 +1,14 @@
+{
+  "yeYeSummon": {
+    "implements": "combatEvent",
+    "script": "combat/pagodaYeYeSummon",
+    "patches": [],
+    "priority": 10,
+    "schema": {
+      "type": "object",
+      "properties": {},
+      "additionalProperties": false
+    },
+    "description": "{Huluwa}\\nSummons one temporary Huluwa at the beginning of combat."
+  }
+}

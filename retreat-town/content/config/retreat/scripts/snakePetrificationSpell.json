@@ -1,0 +1,86 @@
+{
+  "massPetrification": {
+    "name": "Mass Petrification",
+    "type": "ability",
+    "level": 3,
+    "targetType": "CREATURE",
+    "animation": {
+      "affect": [
+        {
+          "effectName": "petrification"
+        }
+      ]
+    },
+    "sounds": {
+      "cast": "PARALYZE"
+    },
+    "levels": {
+      "base": {
+        "range": "0",
+        "targetModifier": {
+          "smart": false
+        },
+        "description": "Petrifies this stack and susceptible adjacent enemies for up to three rounds. Petrified stacks take 50% less damage, cannot act or retaliate, and are freed when attacked. Affected stacks cannot be affected by Mass Petrification again for four rounds from the cast, even if freed early. Uses one charge; additional charges may be gained with stack experience.",
+        "cost": 0,
+        "power": 0,
+        "battleEffects": {
+          "petrify": {
+            "type": "retreat-town:snakePetrification",
+            "bonus": {
+              "notActive": {
+                "type": "NOT_ACTIVE",
+                "subtype": "spell.stoneGaze",
+                "val": 0,
+                "turns": 3,
+                "duration": [
+                  "UNTIL_BEING_ATTACKED",
+                  "N_TURNS"
+                ]
+              },
+              "noRetaliation": {
+                "type": "NO_RETALIATION",
+                "val": 0,
+                "turns": 3,
+                "duration": [
+                  "UNTIL_BEING_ATTACKED",
+                  "N_TURNS"
+                ]
+              },
+              "damageReduction": {
+                "type": "GENERAL_DAMAGE_REDUCTION",
+                "val": 50,
+                "turns": 3,
+                "duration": [
+                  "UNTIL_BEING_ATTACKED",
+                  "N_TURNS"
+                ]
+              }
+            }
+          }
+        }
+      },
+      "none": {},
+      "basic": {},
+      "advanced": {},
+      "expert": {}
+    },
+    "flags": {
+      "indifferent": true
+    },
+    "school": {},
+    "power": 0,
+    "defaultGainChance": 0,
+    "targetCondition": {
+      "noneOf": {
+        "bonus.SIEGE_WEAPON": "absolute",
+        "stoneGazeImmunity": {
+          "type": "bonus",
+          "bonusType": "SPELL_IMMUNITY",
+          "bonusSubtype": "spell.stoneGaze",
+          "mode": "normal"
+        }
+      }
+    },
+    "canCastOnlyOnSelf": true
+  }
+}

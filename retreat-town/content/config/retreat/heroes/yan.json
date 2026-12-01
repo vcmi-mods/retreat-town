@@ -1,56 +1,59 @@
 {
-	"14yan" : {
-		"class" : "yingYanMaster",
-		"female" : false,
-		"texts" : {
-			"name" : "Tu Shan Yan",
-			"biography" : "Tu Shan Yan is a survivor of the devastated Tu Shan Clan, which was one of the largest clan in land.",
-			"specialty" : {
-				"description" : "Receives a 5% per level bonus to Sorcery skill percentage.",
-				"tooltip" : "Secondary Skill Bonus: Sorcery",
-				"name" : "Sorcery"
-			}
-		},
-		"images" : {
-			"specialtySmall" : "retreat/heroes/yan/spec-small",
-			"specialtyLarge" : "retreat/heroes/yan/spec-large",
-			"large" : "retreat/heroes/yan/HPL005EL",
-			"small" : "retreat/heroes/yan/HPS005EL"
-		},
-
-		"spellbook" : [
-			"iceBolt"
-		],
-		"army" : [
-			{
-				"creature" : "amHuluLeaf",
-				"min" : 15,
-				"max" : 25
-			},
-			{
-				"creature" : "amMonkey",
-				"min" : 5,
-				"max" : 7
-			},
-			{
-				"creature" : "amCultivator",
-				"min" : 3,
-				"max" : 4
-			}
-		],
-		"skills" : [
-			{
-				"level" : "basic",
-				"skill" : "sorcery"
-			},
-			{
-				"level" : "basic",
-				"skill" : "airMagic"
-			}
-		],
-
-		"specialty" : {
-			"secondary" : "sorcery"
-		}
-	}
+  "14yan": {
+    "class": "yingYanMaster",
+    "female": false,
+    "texts": {
+      "name": "Tu Shan Yan",
+      "biography": "Tu Shan Yan is a survivor of the devastated Tu Shan Clan, which was one of the largest clan in land.",
+      "specialty": {
+        "name": "Spirit Fox Substitute",
+        "tooltip": "Spirit Fox Substitute",
+        "description": "Whenever a physical attack could destroy a friendly army stack of at least two creatures, damage is limited so that at least half the creatures (rounded down) survive. Does not protect summoned creatures, clones or commanders."
+      }
+    },
+    "images": {
+      "specialtySmall": "retreat/heroes/yan/spec-small",
+      "specialtyLarge": "retreat/heroes/yan/spec-large",
+      "large": "retreat/heroes/yan/HPL005EL",
+      "small": "retreat/heroes/yan/HPS005EL"
+    },
+    "spellbook": [
+      "iceBolt"
+    ],
+    "army": [
+      {
+        "creature": "amHuluLeaf",
+        "min": 15,
+        "max": 25
+      },
+      {
+        "creature": "amMonkey",
+        "min": 5,
+        "max": 7
+      },
+      {
+        "creature": "amCultivator",
+        "min": 3,
+        "max": 4
+      }
+    ],
+    "skills": [
+      {
+        "level": "basic",
+        "skill": "sorcery"
+      },
+      {
+        "level": "basic",
+        "skill": "airMagic"
+      }
+    ],
+    "specialty": {
+      "bonuses": {
+        "spiritFox": {
+          "type": "spiritFoxProtection",
+          "val": 1
+        }
+      }
+    }
+  }
 }

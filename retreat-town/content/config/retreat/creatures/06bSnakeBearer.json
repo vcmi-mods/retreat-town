@@ -1,96 +1,100 @@
 {
-	"amSnakeBearer" : {
-		"name" : {
-			"plural" : "Snake Bearers",
-			"singular" : "Snake Bearer"
-		},
-		"advMapAmount" : {
-			"max" : 10,
-			"min" : 5
-		},
-		"faction" : "retreat",
-		"aiValue" : 1802,
-		"fightValue" : 1508,
-		"attack" : 15,
-		"defense" : 15,
-		"cost" : {
-			"gold" : 1000
-		},
-		"damage" : {
-			"max" : 25,
-			"min" : 20
-		},
-		"speed" : 9,
-		"graphics" : {
-			"animation" : "retreat/battle/CR210.def",
-			"map" : "retreat/map/AVW210.def",
-			"iconSmall" : "retreat/iconsSmall/CPrS210.bmp",
-			"iconLarge" : "retreat/iconsBig/CPrL210.bmp",
-			"timeBetweenFidgets" : 1,
-			"animationTime" : {
-				"walk" : 1,
-				"attack" : 1,
-				"idle" : 10
-			},
-			"missile" : {
-				"projectile" : "PMAGEX.def",
-				"attackClimaxFrame" : 12,
-				"offset" : {
-					"upperX" : 37,
-					"upperY" : -98,
-					"middleX" : 62,
-					"middleY" : -53,
-					"lowerX" : 28,
-					"lowerY" : -20
-				},
-				"frameAngles" : [
-					90,
-					72,
-					45,
-					27,
-					0,
-					-27,
-					-45,
-					-72,
-					-90,
-					0,
-					0,
-					0
-				]
-			}
-		},
-		"hitPoints" : 110,
-		"doubleWide" : true,
-		"growth" : 2,
-		"level" : 6,
-		"upgrades" : [
-			"amJiuYing"
-		],
-		"shots" : 24,
-		"sound" : {
-			"attack" : "retreat/S209ATTK.wav",
-			"defend" : "retreat/S209DFND.wav",
-			"killed" : "retreat/S209KILL.wav",
-			"move" : "retreat/S209MOVE.wav",
-			"shoot" : "retreat/S209SHOT.wav",
-			"wince" : "retreat/S209WNCE.wav"
-		},
-		"abilities" : {
-			"canShoot" : {
-				"type" : "SHOOTER" //casts 1
-			},
-			"no melee penalty" : {
-				"type" : "NO_MELEE_PENALTY"
-			},
-			"poison" : {
-				"type" : "SPELL_AFTER_ATTACK",
-				"subtype" : "poison",
-				"val" : 100,
-				"addInfo" : [
-					0,
-					2
-				]
-			}
-		}
-	}
+  "amSnakeBearer": {
+    "name": {
+      "plural": "Snake Bearers",
+      "singular": "Snake Bearer"
+    },
+    "advMapAmount": {
+      "max": 10,
+      "min": 5
+    },
+    "faction": "retreat",
+    "aiValue": 2500,
+    "fightValue": 2025,
+    "attack": 15,
+    "defense": 15,
+    "cost": {
+      "gold": 1450
+    },
+    "damage": {
+      "max": 25,
+      "min": 20
+    },
+    "speed": 9,
+    "graphics": {
+      "animation": "retreat/battle/CR210.def",
+      "map": "retreat/map/AVW210.def",
+      "iconSmall": "retreat/iconsSmall/CPrS210.bmp",
+      "iconLarge": "retreat/iconsBig/CPrL210.bmp",
+      "timeBetweenFidgets": 1,
+      "animationTime": {
+        "walk": 1,
+        "attack": 1,
+        "idle": 10
+      },
+      "missile": {
+        "projectile": "PMAGEX.def",
+        "attackClimaxFrame": 12,
+        "offset": {
+          "upperX": 37,
+          "upperY": -98,
+          "middleX": 62,
+          "middleY": -53,
+          "lowerX": 28,
+          "lowerY": -20
+        },
+        "frameAngles": [
+          90,
+          72,
+          45,
+          27,
+          0,
+          -27,
+          -45,
+          -72,
+          -90,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "hitPoints": 110,
+    "doubleWide": true,
+    "growth": 2,
+    "level": 6,
+    "upgrades": [
+      "amJiuYing"
+    ],
+    "shots": 24,
+    "sound": {
+      "attack": "retreat/S209ATTK.wav",
+      "defend": "retreat/S209DFND.wav",
+      "killed": "retreat/S209KILL.wav",
+      "move": "retreat/S209MOVE.wav",
+      "shoot": "retreat/S209SHOT.wav",
+      "wince": "retreat/S209WNCE.wav"
+    },
+    "abilities": {
+      "canShoot": {
+        "type": "SHOOTER"
+      },
+      "no melee penalty": {
+        "type": "NO_MELEE_PENALTY"
+      },
+      "massPetrification": {
+        "type": "SPELLCASTER",
+        "subtype": "retreat-town:massPetrification",
+        "val": 0,
+        "icon": "bonuses/pagodaMassPetrification.png"
+      },
+      "petrificationCasts": {
+        "type": "CASTS",
+        "val": 1
+      },
+      "petrificationManual": {
+        "type": "NO_SPELLCAST_BY_DEFAULT"
+      }
+    }
+  }
 }

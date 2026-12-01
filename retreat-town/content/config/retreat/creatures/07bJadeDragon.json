@@ -1,90 +1,95 @@
 {
-	"amJadeDragon" : {
-		"name" : {
-			"plural" : "Jade Dragons",
-			"singular" : "Jade Dragon"
-		},
-		"advMapAmount" : {
-			"max" : 8,
-			"min" : 3
-		},
-		"faction" : "retreat",
-		"aiValue" : 9924,
-		"attack" : 24,
-		"cost" : {
-			"gold" : 4500,
-			"gems" : 2
-		},
-		"damage" : {
-			"max" : 50,
-			"min" : 40
-		},
-		"defense" : 30,
-		"fightValue" : 7705,
-		"graphics" : {
-			"animation" : "retreat/battle/CR212.def",
-			"animationTime" : {
-				"attack" : 1,
-				"idle" : 10,
-				"walk" : 1
-			},
-			"map" : "retreat/map/AVW212.def",
-			"iconSmall" : "retreat/iconsSmall/CPrS212.bmp",
-			"iconLarge" : "retreat/iconsBig/CPrL212.bmp",
-			"timeBetweenFidgets" : 1
-		},
-		"doubleWide" : true,
-		"growth" : 1,
-		"hitPoints" : 300,
-		"level" : 7,
-		"upgrades" : [
-			"amYingLong"
-		],
-		"sound" : {
-			"attack" : "retreat/S211ATTK.wav",
-			"defend" : "retreat/S211DFND.wav",
-			"killed" : "retreat/S211KILL.wav",
-			"move" : "retreat/S211MOVE.wav",
-			"wince" : "retreat/S211WNCE.wav"
-		},
-		"speed" : 17,
-		"abilities" : {
-			"basicSlayer" : {
-				"type" : "KING",
-				"val" : 0,
-				"valueType" : "ADDITIVE_VALUE"
-			},
-
-			"dragon" : {
-				"type" : "DRAGON_NATURE"
-			},
-			"canFly" : {
-				"type" : "FLYING"
-			},
-			"fireImmunity" : {
-				"type" : "SPELL_SCHOOL_IMMUNITY",
-				"subtype" : "fire"
-			},
-			"spellFireWall" : {
-				"type" : "SPELL_AFTER_ATTACK",
-				"subtype" : "fireWall",
-				"val" : 50,
-				"addInfo" : [
-					3,
-					2
-				]
-			},
-			"spellpower" : {
-				"type" : "CREATURE_SPELL_POWER",
-				"val" : 100
-			},
-			"twohexattackbreath" : {
-				"type" : "TWO_HEX_ATTACK_BREATH"
-			},
-			"healer" : {
-				"type" : "HEALER",
-				"subtype" : "firstAid"
-			}
-		}
-	}
+  "amJadeDragon": {
+    "name": {
+      "plural": "Jade Dragons",
+      "singular": "Jade Dragon"
+    },
+    "advMapAmount": {
+      "max": 8,
+      "min": 3
+    },
+    "faction": "retreat",
+    "aiValue": 9924,
+    "attack": 24,
+    "cost": {
+      "gold": 5000,
+      "gems": 2
+    },
+    "damage": {
+      "max": 50,
+      "min": 40
+    },
+    "defense": 30,
+    "fightValue": 7200,
+    "graphics": {
+      "animation": "retreat/battle/CR212.def",
+      "animationTime": {
+        "attack": 1,
+        "idle": 10,
+        "walk": 1
+      },
+      "map": "retreat/map/AVW212.def",
+      "iconSmall": "retreat/iconsSmall/CPrS212.bmp",
+      "iconLarge": "retreat/iconsBig/CPrL212.bmp",
+      "timeBetweenFidgets": 1
+    },
+    "doubleWide": true,
+    "growth": 1,
+    "hitPoints": 300,
+    "level": 7,
+    "upgrades": [
+      "amYingLong"
+    ],
+    "sound": {
+      "attack": "retreat/S211ATTK.wav",
+      "defend": "retreat/S211DFND.wav",
+      "killed": "retreat/S211KILL.wav",
+      "move": "retreat/S211MOVE.wav",
+      "wince": "retreat/S211WNCE.wav"
+    },
+    "speed": 17,
+    "abilities": {
+      "basicSlayer": {
+        "type": "KING",
+        "val": 0,
+        "valueType": "ADDITIVE_VALUE"
+      },
+      "dragon": {
+        "type": "DRAGON_NATURE"
+      },
+      "canFly": {
+        "type": "FLYING"
+      },
+      "twohexattackbreath": {
+        "type": "TWO_HEX_ATTACK_BREATH"
+      },
+      "dragonFury": {
+        "type": "ADDITIONAL_ATTACK",
+        "val": 1,
+        "effectRange": "ONLY_MELEE_FIGHT",
+        "limiters": [
+          {
+            "type": "HAS_ANOTHER_BONUS_LIMITER",
+            "bonusType": "ATTACKS_NEAREST_CREATURE"
+          }
+        ],
+        "description": "{Dragon Fury}\n+1 melee attack\nwhile berserk.",
+        "icon": "bonuses/pagodaDragonFury.png"
+      },
+      "waterImmunity": {
+        "type": "NEGATIVE_EFFECTS_IMMUNITY",
+        "subtype": "water"
+      },
+      "dragonVitality": {
+        "type": "COMBAT_EVENT_TRIGGER",
+        "subtype": "dragonVitality",
+        "val": 1,
+        "icon": "bonuses/pagodaDragonVitality.png"
+      },
+      "dragonSkeleton": {
+        "type": "SKELETON_TRANSFORMER_TARGET",
+        "subtype": "boneDragon"
+      }
+    }
+  }
 }

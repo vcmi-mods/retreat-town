@@ -1,0 +1,28 @@
+{
+  "name": "HotA Heroes Balance compatibility",
+  "description": "Applies HotA creature specialty scaling to the six Pagoda native creature specialists: 10% for tier 1 and 20% for tiers 2–7. Custom specialties and town balance remain unchanged.",
+  "author": "Pagoda contributors",
+  "version": "1.1",
+  "modType": "Compatibility",
+  "depends": [
+    "hota.gamebalance.heroes"
+  ],
+  "heroes": [
+    "config/hotaBalanceHeroes.json"
+  ],
+  "english": {
+    "translations": [
+      "translation/english.json"
+    ]
+  },
+  "polish": {
+    "translations": [
+      "translation/polish.json"
+    ]
+  },
+  "chinese": {
+    "translations": [
+      "translation/chinese.json"
+    ]
+  }
+}

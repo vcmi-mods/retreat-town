@@ -1,0 +1,14 @@
+{
+  "soulHook": {
+    "implements": "combatEvent",
+    "script": "combat/pagodaSoulHook",
+    "patches": [],
+    "priority": 0,
+    "schema": {
+      "type": "object",
+      "properties": {},
+      "additionalProperties": false
+    },
+    "description": "{Soul Hook}\nRanged hits pull foes\n1 hex on a straight line.\nAdjacent melee binds."
+  }
+}

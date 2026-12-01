@@ -1,0 +1,18 @@
+{
+  "snakePetrification": {
+    "implements": "spellEffect",
+    "script": "spells/pagodaSnakePetrification",
+    "patches": [],
+    "schema": {
+      "properties": {
+        "type": {},
+        "bonus": {
+          "additionalProperties": {
+            "$ref": "bonusInstance.json"
+          }
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

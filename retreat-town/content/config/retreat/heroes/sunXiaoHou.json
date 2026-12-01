@@ -6,7 +6,7 @@
 			"name" : "Sun Xiao Hou",
 			"biography" : "Sun Xiao Hou is a monkey from the Waterfall Cave. His ambition is to become a great monkey as the Monkey King Sun Wukong.",
 			"specialty" : {
-				"description" : "Increases the speed of Monkeys, Monkey Elders, or Monkey Leaders by 1 and their Attack and Defense skills by 5% for every 2 levels (rounded up).",
+				"description" : "Monkeys, Monkey Chieftains and Monkey Kings gain +1 Speed and a 5% bonus to base Attack and Defense for every 2 full hero levels.",
 				"tooltip" : "Creature Bonus: Monkeys",
 				"name" : "Monkeys"
 			}

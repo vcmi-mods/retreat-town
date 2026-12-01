@@ -1,0 +1,10 @@
+{
+  "mythology-town:myMedusa": {
+    "abilities": {
+      "pagodaSerpentineNature": {
+        "type": "retreat-town:serpentineNature",
+        "val": 1
+      }
+    }
+  }
+}

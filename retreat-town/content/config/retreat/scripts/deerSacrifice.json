@@ -1,0 +1,14 @@
+{
+  "deerSacrifice": {
+    "implements": "combatEvent",
+    "script": "combat/pagodaDeerSacrifice",
+    "patches": [],
+    "priority": 100,
+    "schema": {
+      "type": "object",
+      "properties": {},
+      "additionalProperties": false
+    },
+    "description": "{Purifying Sacrifice}\nMelee death heals and\ncleanses the surviving\nfoe. No resurrection."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "buddhaEnlightenment": {
+    "implements": "combatEvent",
+    "script": "combat/pagodaBuddhaEnlightenment",
+    "patches": [],
+    "priority": 10,
+    "schema": {
+      "type": "object",
+      "properties": {},
+      "additionalProperties": false
+    },
+    "description": "{Buddha’s Enlightenment}\nLast monk: heal, shield,\nstat boost and one rebirth.\nOnce per battle."
+  }
+}

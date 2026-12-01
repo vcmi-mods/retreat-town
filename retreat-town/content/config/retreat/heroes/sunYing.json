@@ -6,7 +6,7 @@
 			"name" : "Sun Ying",
 			"biography" : "Sun Ying is the shadow of the Monkey King Sun Wukong. He has inherited Wukong's integrity and toughness, but he is not able to well control his anger and recklessness.",
 			"specialty" : {
-				"description" : "Receives a 5% per level bonus to Armorer skill percentage.",
+				"description" : "Increases the effect of the Armorer skill by 5% per hero level.",
 				"tooltip" : "Secondary Skill Bonus: Armorer",
 				"name" : "Armorer"
 			}
