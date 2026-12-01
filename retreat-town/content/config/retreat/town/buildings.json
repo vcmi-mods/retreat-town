@@ -180,7 +180,7 @@
 					]
 				},
 				"horde1Upgr2" : {
-					"description" : "The Garden of Vines increases weekly production of Hulu Vines by 10 per week.",
+					"description" : "The Garden of Vines increases weekly production of Hulu Earthroots by 10 per week.",
 					"name" : "{Garden of Vines}",
 					"cost" : {
 						"gold" : 1000
@@ -325,7 +325,7 @@
 					] //check
 				},
 				"dwellingLvl4" : {
-					"description" : "The Wall of Carvings allows to recruit Dhuta Walkers.",
+					"description" : "The Wall of Carvings allows to recruit Dhutas.",
 					"name" : "Wall of Carvings",
 					"cost" : {
 						"gold" : 2000,
@@ -427,7 +427,7 @@
 					"upgrades" : "dwellingLvl3"
 				},
 				"dwellingUpLvl4" : {
-					"description" : "The Wall of Carvings allows to recruit Dhuta Seekers.",
+					"description" : "The Wall of Carvings allows to recruit Dhuta Exorcists.",
 					"name" : "Adv. Wall of Carvings",
 					"cost" : {
 						"ore" : 5,
@@ -485,7 +485,7 @@
 				},
 
 				"dwellingUp2Lvl1" : {
-					"description" : "The Vine Yard allows to recruit Hulu Vines.",
+					"description" : "The Vine Yard allows to recruit Hulu Earthroots.",
 					"name" : "{Upg. Vine Yard}",
 					"cost" : {
 						"gold" : 1500,
@@ -494,12 +494,9 @@
 					},
 					"requires" : [
 						"allOf",
-						[
-							"castle"
-						],
-						[
-							"dwellingUpLvl6"
-						]
+						["citadel"],
+						["mageGuild1"],
+						["horde1"]
 					],
 
 					"upgrades" : "dwellingUpLvl1"
@@ -514,12 +511,15 @@
 					},
 
 					"requires" : [
-						"dwellingUp2Lvl1"
+						"allOf",
+						["castle"],
+						["blacksmith"],
+						["mageGuild1"]
 					],
 					"upgrades" : "dwellingUpLvl2"
 				},
 				"dwellingUp2Lvl3" : {
-					"description" : "The Hall of Trials allows to recruit Golden Core Cultivators.",
+					"description" : "The Hall of Trials allows to recruit Celestial Cultivators.",
 					"name" : "{Upg. Hall of Trials}",
 					"cost" : {
 						"gold" : 3000,
@@ -530,17 +530,14 @@
 
 					"requires" : [
 						"allOf",
-						[
-							"castle"
-						],
-						[
-							"dwellingUpLvl6"
-						]
+						["castle"],
+						["mageGuild2"],
+						["special2"]
 					],
 					"upgrades" : "dwellingUpLvl3"
 				},
 				"dwellingUp2Lvl4" : {
-					"description" : "The Wall of Carvings allows to recruit Dhuta Venerables.",
+					"description" : "The Wall of Carvings allows to recruit Vajra Dhutas.",
 					"name" : "{Upg. Wall of Carvings}",
 					"cost" : {
 						"ore" : 15,
@@ -549,7 +546,10 @@
 					},
 
 					"requires" : [
-						"dwellingUp2Lvl3"
+						"allOf",
+						["castle"],
+						["mageGuild2"],
+						["anyOf", ["mageGuild3"], ["allOf", ["special2"], ["dwellingUpLvl3"]]]
 					],
 					"upgrades" : "dwellingUpLvl4"
 				},
@@ -562,7 +562,10 @@
 					},
 
 					"requires" : [
-						"dwellingUp2Lvl4"
+						"allOf",
+						["castle"],
+						["mageGuild2"],
+						["anyOf", ["mageGuild3"], ["resourceSilo"]]
 					],
 					"upgrades" : "dwellingUpLvl5"
 				},
@@ -579,15 +582,9 @@
 
 					"requires" : [
 						"allOf",
-						[
-							"castle"
-						],
-						[
-							"dwellingUpLvl6"
-						],
-						[
-							"mageGuild4"
-						]
+						["castle"],
+						["mageGuild4"],
+						["resourceSilo"]
 					],
 					"upgrades" : "dwellingUpLvl6"
 				},
@@ -601,7 +598,10 @@
 						"gems" : 50
 					},
 					"requires" : [
-						"dwellingUp2Lvl6"
+						"allOf",
+						["castle"],
+						["mageGuild4"],
+						["anyOf", ["mageGuild5"], ["special1"]]
 					],
 
 					"upgrades" : "dwellingUpLvl7"

@@ -1,0 +1,14 @@
+{
+	"sevenSeedsBlessing": {
+		"implements": "combatEvent",
+		"script": "combat/pagodaSevenSeeds",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Seven Seeds' Blessing}\nMultiples of 7: Bless\non first hit (1 round).\n+1 speed above ground."
+	}
+}

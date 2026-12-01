@@ -6,7 +6,7 @@
 			"name" : "Sheng Fu Gui",
 			"biography" : "Sheng Fu Gui is born a successful merchant and entrepreneur. His capability and personality are both highly recognised by the folks.",
 			"specialty" : {
-				"description" : "Receives a 5% per level bonus to Estates skill.",
+				"description" : "Increases the effect of the Estates skill by 5% per hero level.",
 				"tooltip" : "Secondary Skill Bonus: Estates",
 				"name" : "Estates"
 			}

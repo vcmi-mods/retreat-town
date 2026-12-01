@@ -6,12 +6,12 @@
 			},
 			"warmachine" : {
 				"icon" : "bonuses/ballista.png",
-				"description" : "{War Machine}\nA missile weapon that shoots projectiles towards enemy troops."
+				"description" : "{War Machine}\nRanged siege weapon."
 			},
 			"dummyIcon" : {
 				"type" : "NONE",
 				"icon" : "bonuses/noretaliation.png",
-				"description" : "{War Machine}\nWar machine is unable to retaliate against attacks."
+				"description" : "{War Machine}\nCannot retaliate."
 			}
 		}
 	}

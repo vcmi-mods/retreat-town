@@ -1,82 +1,85 @@
 {
-	"amFireDragon" : {
-		"name" : {
-			"plural" : "Fire Dragons",
-			"singular" : "Fire Dragon"
-		},
-		"advMapAmount" : {
-			"max" : 10,
-			"min" : 4
-		},
-		"faction" : "retreat",
-		"aiValue" : 4939,
-		"attack" : 18,
-		"cost" : {
-			"gold" : 2200,
-			"gems" : 1
-		},
-		"damage" : {
-			"max" : 50,
-			"min" : 40
-		},
-		"defense" : 16,
-		"fightValue" : 3955,
-		"graphics" : {
-			"animation" : "retreat/battle/CR211.DEF",
-			"animationTime" : {
-				"attack" : 1,
-				"idle" : 10,
-				"walk" : 1
-			},
-			"map" : "retreat/map/AVW211.def",
-			"iconSmall" : "retreat/iconsSmall/CPrS211.bmp",
-			"iconLarge" : "retreat/iconsBig/CPrL211.bmp",
-			"timeBetweenFidgets" : 1
-		},
-		"doubleWide" : true,
-		"growth" : 1,
-		"hitPoints" : 180,
-		"level" : 7,
-		"upgrades" : [
-			"amJadeDragon"
-		],
-		"sound" : {
-			"attack" : "retreat/S211ATTK.wav",
-			"defend" : "retreat/S211DFND.wav",
-			"killed" : "retreat/S211KILL.wav",
-			"move" : "retreat/S211MOVE.wav",
-			"wince" : "retreat/S211WNCE.wav"
-		},
-		"speed" : 12,
-		"abilities" : {
-			"basicSlayer" : {
-				"type" : "KING",
-				"val" : 0,
-				"valueType" : "ADDITIVE_VALUE"
-			},
-			"dragon" : {
-				"type" : "DRAGON_NATURE"
-			},
-			"canFly" : {
-				"type" : "FLYING"
-			},
-			"fireImmunity" : {
-				"type" : "SPELL_SCHOOL_IMMUNITY",
-				"subtype" : "fire"
-			},
-			"spellFireWall" : {
-				"type" : "SPELL_AFTER_ATTACK",
-				"subtype" : "fireWall",
-				"val" : 50,
-				"addInfo" : 3
-			},
-			"spellpower" : {
-				"type" : "CREATURE_SPELL_POWER",
-				"val" : 100
-			},
-			"twohexattackbreath" : {
-				"type" : "TWO_HEX_ATTACK_BREATH"
-			}
-		}
-	}
+  "amFireDragon": {
+    "name": {
+      "plural": "Fire Dragons",
+      "singular": "Fire Dragon"
+    },
+    "advMapAmount": {
+      "max": 10,
+      "min": 4
+    },
+    "faction": "retreat",
+    "aiValue": 4939,
+    "attack": 18,
+    "cost": {
+      "gold": 2200,
+      "gems": 1
+    },
+    "damage": {
+      "max": 50,
+      "min": 40
+    },
+    "defense": 16,
+    "fightValue": 3955,
+    "graphics": {
+      "animation": "retreat/battle/CR211.DEF",
+      "animationTime": {
+        "attack": 1,
+        "idle": 10,
+        "walk": 1
+      },
+      "map": "retreat/map/AVW211.def",
+      "iconSmall": "retreat/iconsSmall/CPrS211.bmp",
+      "iconLarge": "retreat/iconsBig/CPrL211.bmp",
+      "timeBetweenFidgets": 1
+    },
+    "doubleWide": true,
+    "growth": 1,
+    "hitPoints": 180,
+    "level": 7,
+    "upgrades": [
+      "amJadeDragon"
+    ],
+    "sound": {
+      "attack": "retreat/S211ATTK.wav",
+      "defend": "retreat/S211DFND.wav",
+      "killed": "retreat/S211KILL.wav",
+      "move": "retreat/S211MOVE.wav",
+      "wince": "retreat/S211WNCE.wav"
+    },
+    "speed": 12,
+    "abilities": {
+      "basicSlayer": {
+        "type": "KING",
+        "val": 0,
+        "valueType": "ADDITIVE_VALUE"
+      },
+      "dragon": {
+        "type": "DRAGON_NATURE"
+      },
+      "canFly": {
+        "type": "FLYING"
+      },
+      "twohexattackbreath": {
+        "type": "TWO_HEX_ATTACK_BREATH"
+      },
+      "dragonFury": {
+        "type": "ADDITIONAL_ATTACK",
+        "val": 1,
+        "effectRange": "ONLY_MELEE_FIGHT",
+        "limiters": [
+          {
+            "type": "HAS_ANOTHER_BONUS_LIMITER",
+            "bonusType": "ATTACKS_NEAREST_CREATURE"
+          }
+        ],
+        "description": "{Dragon Fury}\n+1 melee attack\nwhile berserk.",
+        "icon": "bonuses/pagodaDragonFury.png"
+      },
+      "dragonSkeleton": {
+        "type": "SKELETON_TRANSFORMER_TARGET",
+        "subtype": "boneDragon"
+      }
+    }
+  }
 }

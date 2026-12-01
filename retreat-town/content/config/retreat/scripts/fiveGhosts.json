@@ -1,0 +1,14 @@
+{
+  "fiveGhosts": {
+    "implements": "combatEvent",
+    "script": "combat/pagodaFiveGhosts",
+    "patches": [],
+    "priority": 10,
+    "schema": {
+      "type": "object",
+      "properties": {},
+      "additionalProperties": false
+    },
+    "description": "{Five Ghosts}\nSummons up to five\nfamiliars at battle start."
+  }
+}

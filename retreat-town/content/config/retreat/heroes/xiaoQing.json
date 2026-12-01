@@ -6,7 +6,7 @@
 			"name" : "Xiao Qing",
 			"biography" : "Xiao Qing is a flying snake that has gained human form through hundreds of years of Taoist practice.",
 			"specialty" : {
-				"description" : "Receives a 5% per level bonus to Logistics skill percentage.",
+				"description" : "Increases the effect of the Logistics skill by 5% per hero level.",
 				"tooltip" : "Secondary Skill Bonus: Logistics",
 				"name" : "Logistics"
 			}

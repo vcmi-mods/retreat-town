@@ -1,62 +1,62 @@
 {
-	"09huangPao" : {
-		"class" : "yingYanMaster",
-		"female" : false,
-		"texts" : {
-			"name" : "Huang Pao",
-			"biography" : "With strong Taoist power, Huang Pao is able to travel between the worlds of the living and the dead. However, he was expelled from the Taoist Alliance for practicing prohibited dark magics.",
-			"specialty" : {
-				"description" : "Casts Resurrection with effect increased by 3% for every n hero levels, where n is the level of the targeted creature.",
-				"tooltip" : "Spell Bonus: Resurrection",
-				"name" : "Resurrection"
-			}
-		},
-		"images" : {
-			"specialtySmall" : "retreat/heroes/huangPao/spec-small.png",
-			"specialtyLarge" : "retreat/heroes/huangPao/spec-large.png",
-			"large" : "retreat/heroes/huangPao/HPL000EL",
-			"small" : "retreat/heroes/huangPao/HPS000EL"
-		},
-		"spellbook" : [
-			"resurrection"
-		],
-		"army" : [
-			{
-				"creature" : "amHuluLeaf",
-				"min" : 15,
-				"max" : 25
-			},
-			{
-				"creature" : "amMonkey",
-				"min" : 5,
-				"max" : 7
-			},
-			{
-				"creature" : "amCultivator",
-				"min" : 3,
-				"max" : 4
-			}
-		],
-		"skills" : [
-			{
-				"level" : "basic",
-				"skill" : "wisdom"
-			},
-			{
-				"level" : "basic",
-				"skill" : "intelligence"
-			}
-		],
-
-		"specialty" : {
-			"bonuses" : {
-				"resurrection" : {
-					"subtype" : "resurrection",
-					"type" : "SPECIAL_SPELL_LEV",
-					"updater" : "TIMES_HERO_LEVEL",
-					"val" : 3
-				}
-			}
-		}
-	}
+  "09huangPao": {
+    "class": "yingYanMaster",
+    "female": false,
+    "texts": {
+      "name": "Huang Pao",
+      "biography": "With strong Taoist power, Huang Pao is able to travel between the worlds of the living and the dead. However, he was expelled from the Taoist Alliance for practicing prohibited dark magics.",
+      "specialty": {
+        "name": "Corpse Servitude",
+        "tooltip": "Corpse Servitude",
+        "description": "When an allied original creature stack destroys a living enemy stack with a physical attack, Huang Pao summons one undead Corpse Servant for the current battle, once per enemy stack. Its health is the victim creature’s base HP increased by 5% per hero level above 1 (up to double), with a minimum of 15 and a maximum of 500. Clones, summoned units, commanders and war machines are excluded. No servant is raised from the last eligible enemy stack."
+      }
+    },
+    "images": {
+      "specialtySmall": "retreat/heroes/huangPao/spec-small.png",
+      "specialtyLarge": "retreat/heroes/huangPao/spec-large.png",
+      "large": "retreat/heroes/huangPao/HPL000EL",
+      "small": "retreat/heroes/huangPao/HPS000EL"
+    },
+    "spellbook": [
+      "resurrection"
+    ],
+    "army": [
+      {
+        "creature": "amHuluLeaf",
+        "min": 15,
+        "max": 25
+      },
+      {
+        "creature": "amMonkey",
+        "min": 5,
+        "max": 7
+      },
+      {
+        "creature": "amCultivator",
+        "min": 3,
+        "max": 4
+      }
+    ],
+    "skills": [
+      {
+        "level": "basic",
+        "skill": "wisdom"
+      },
+      {
+        "level": "basic",
+        "skill": "intelligence"
+      }
+    ],
+    "specialty": {
+      "bonuses": {
+        "corpseServitude": {
+          "type": "COMBAT_EVENT_TRIGGER",
+          "subtype": "corpseServitude",
+          "val": 1,
+          "updater": "TIMES_HERO_LEVEL",
+          "hidden": true
+        }
+      }
+    }
+  }
 }

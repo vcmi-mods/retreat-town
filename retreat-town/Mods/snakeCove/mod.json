@@ -1,0 +1,13 @@
+{
+  "name": "Snake Ancestor – hota.cove compatibility",
+  "description": "Marks selected serpentine creatures for Lv Mu. No combat stats or other abilities changed.",
+  "author": "Pagoda contributors",
+  "version": "1.0",
+  "modType": "Compatibility",
+  "depends": [
+    "hota.cove"
+  ],
+  "creatures": [
+    "config/serpentineNature.json"
+  ]
+}

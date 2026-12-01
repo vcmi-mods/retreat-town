@@ -1,0 +1,31 @@
+{
+  "name": "Xiao Qing: Ascension",
+  "description": "Optional replacement of Xiao Qing’s Logistics specialty with Ascension. WARNING: Ascension can bypass map spell bans, including Fly bans. Enable only for maps where flight is intended. Keep disabled for restricted scenarios. Do not toggle in existing saves.",
+  "version": "1.0.0",
+  "author": "OpenAI (VCMI restoration prototype)",
+  "modType": "Mechanics",
+  "keepDisabled": true,
+  "compatibility": {
+    "min": "1.8.0"
+  },
+  "heroes": [
+    "config/xiaoQing.json"
+  ],
+  "spells": [
+    "config/ascension.json"
+  ],
+  "polish": {
+    "name": "Xiao Qing: Wniebowstąpienie",
+    "description": "Opcjonalna zamiana specjalizacji Logistyka na Wniebowstąpienie. UWAGA: zaklęcie omija zakazy czarów na mapie, w tym zakaz Lotu. Włączaj tylko na mapach dopuszczających lot. Nie zmieniaj ustawienia w trakcie zapisanej rozgrywki.",
+    "translations": [
+      "translation/polish.json"
+    ]
+  },
+  "chinese": {
+    "name": "青女：腾空",
+    "description": "可选替换青女的后勤术特长。注意：腾空可绕过地图的法术禁用规则，包括飞行术禁用。仅在允许飞行的地图启用；请勿在已有存档中切换。",
+    "translations": [
+      "translation/chinese.json"
+    ]
+  }
+}

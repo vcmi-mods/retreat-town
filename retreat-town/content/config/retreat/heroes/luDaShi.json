@@ -6,7 +6,7 @@
 			"name" : "Lu Da Shi",
 			"biography" : "Lu Da Shi is such a mysterious person who can manipulate the weather and geography to his advantage.",
 			"specialty" : {
-				"description" : "Receives a 5% per level bonus to Mysticism skill percentage.",
+				"description" : "Increases the effect of the Mysticism skill by 5% per hero level.",
 				"tooltip" : "Secondary Skill Bonus: Mysticism",
 				"name" : "Mysticism"
 			}

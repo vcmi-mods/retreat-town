@@ -1,0 +1,62 @@
+{
+  "retreat-town:02sunXiaoHou": {
+    "specialty": {
+      "stepSize": 20
+    },
+    "texts": {
+      "specialty": {
+        "description": "Monkeys, Monkey Chieftains and Monkey Kings gain +1 Speed and a 20% bonus to base Attack and Defense for every 2 full hero levels."
+      }
+    }
+  },
+  "retreat-town:10dingChan": {
+    "specialty": {
+      "stepSize": 20
+    },
+    "texts": {
+      "specialty": {
+        "description": "Increases the Attack and Defense of Fire Dragons, Jade Dragons and Ying Long by 20% of their base values for every seven full hero levels. Also grants these creatures +1 Speed."
+      }
+    }
+  },
+  "retreat-town:01yeYe": {
+    "specialty": {
+      "stepSize": 10
+    },
+    "texts": {
+      "specialty": {
+        "description": "Hulu Leaves, Hulu Flowers and Hulu Earthroots gain +1 Speed and a 10% bonus to base Attack and Defense for each hero level. At the start of battle, summons one temporary Huluwa if there is a free hex. It gains 2 health per Hulu in the army and +2 Attack, Defense and damage for each hero level above 10. Huluwa does not remain after battle."
+      }
+    }
+  },
+  "retreat-town:04hanYou": {
+    "specialty": {
+      "stepSize": 20
+    },
+    "texts": {
+      "specialty": {
+        "description": "Cultivators, Sword Cultivators and Celestial Cultivators gain +1 Speed and a 20% bonus to base Attack and Defense for every 3 full hero levels. At the start of battle, Sword Wind grants Sword Cultivators and Celestial Cultivators +1 Speed for a combined total of at least 20 of these creatures, and another +1 for each doubling of that total (40, 80, 160, etc.). The bonus lasts for the battle."
+      }
+    }
+  },
+  "retreat-town:05lvMu": {
+    "specialty": {
+      "stepSize": 20
+    },
+    "texts": {
+      "specialty": {
+        "description": "Snake Graspers, Snake Bearers and Jiu Yings gain +1 Speed and a 20% bonus to base Attack and Defense for every 6 full hero levels. Snake Ancestor: allied creatures of serpentine ancestry always have at least +1 morale, unless unaffected by morale."
+      }
+    }
+  },
+  "retreat-town:12faHai": {
+    "specialty": {
+      "stepSize": 20
+    },
+    "texts": {
+      "specialty": {
+        "description": "Dhutas, Dhuta Exorcists and Vajra Dhutas gain +1 Speed and a 20% bonus to base Attack and Defense for every 4 full hero levels. Chant: these creatures deal 2% more physical damage against undead for each hero level (at least 1 extra damage on a damaging hit)."
+      }
+    }
+  }
+}

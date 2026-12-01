@@ -1,0 +1,92 @@
+{
+  "amSoulReaper": {
+    "graphics": {
+      "animation": "retreat/battle/CR204.def",
+      "animationTime": {
+        "attack": 1,
+        "idle": 10,
+        "walk": 1.2
+      },
+      "map": "retreat/map/AVW204.def",
+      "iconSmall": "retreat/iconsSmall/CPrS204.bmp",
+      "iconLarge": "retreat/iconsBig/CPrL204.bmp",
+      "timeBetweenFidgets": 1,
+      "missile": {
+        "attackClimaxFrame": 7,
+        "projectile": "Phalf.DEF",
+        "offset": {
+          "upperX": 37,
+          "upperY": -98,
+          "middleX": 62,
+          "middleY": -53,
+          "lowerX": 28,
+          "lowerY": -20
+        },
+        "frameAngles": [
+          90,
+          72,
+          45,
+          27,
+          0,
+          -27,
+          -45,
+          -72,
+          -90,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "sound": {
+      "attack": "retreat/S204ATTK.wav",
+      "defend": "retreat/S204DFND.wav",
+      "killed": "retreat/S204KILL.wav",
+      "move": "retreat/S204MOVE.wav",
+      "shoot": "retreat/S204SHOT.wav",
+      "wince": "retreat/S204WNCE.wav"
+    },
+    "faction": "retreat",
+    "advMapAmount": {
+      "min": 10,
+      "max": 20
+    },
+    "name": {
+      "singular": "Soul Reaper",
+      "plural": "Soul Reapers"
+    },
+    "level": 3,
+    "attack": 11,
+    "defense": 11,
+    "hitPoints": 40,
+    "damage": {
+      "min": 6,
+      "max": 10
+    },
+    "speed": 7,
+    "cost": {
+      "gold": 400
+    },
+    "fightValue": 475,
+    "aiValue": 590,
+    "growth": 4,
+    "shots": 1,
+    "excludeFromRandomization": true,
+    "abilities": {
+      "shooter": {
+        "type": "SHOOTER"
+      },
+      "noDistancePenalty": {
+        "type": "NO_DISTANCE_PENALTY"
+      },
+      "soulHook": {
+        "type": "COMBAT_EVENT_TRIGGER",
+        "subtype": "soulHook", "icon": "bonuses/pagodaSoulHook.png",
+        "val": 1
+      },
+      "longWeapon": {
+        "type": "LONG_WEAPON"
+      }
+    }
+  }
+}

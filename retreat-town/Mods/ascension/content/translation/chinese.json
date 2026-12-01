@@ -1,0 +1,10 @@
+{
+  "hero.retreat-town.03xiaoQing.specialty.description": "青女每天可消耗15点魔法值施放一次腾空，获得当天的飞行能力，但不会恢复移动力。气系魔法可降低移动惩罚。",
+  "hero.retreat-town.03xiaoQing.specialty.name": "腾空",
+  "hero.retreat-town.03xiaoQing.specialty.tooltip": "专属法术：腾空",
+  "spell.retreat-town.ascension.ascension.name": "腾空",
+  "spell.retreat-town.ascension.ascension.description.none": "当天可飞行。移动惩罚：40%。每天一次，不恢复移动力。",
+  "spell.retreat-town.ascension.ascension.description.basic": "当天可飞行。移动惩罚：40%。每天一次，不恢复移动力。",
+  "spell.retreat-town.ascension.ascension.description.advanced": "当天可飞行。移动惩罚：20%。每天一次，不恢复移动力。",
+  "spell.retreat-town.ascension.ascension.description.expert": "当天可飞行。移动惩罚：0%。每天一次，不恢复移动力。"
+}
