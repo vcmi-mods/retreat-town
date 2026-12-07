@@ -1,7 +1,7 @@
 {
 	"corpseServitude" : {
-		"implements" : "combatEvent",
-		"script" : "combat/pagodaCorpseServitude",
+		"implements" : "battleEvent",
+		"script" : "battleEvent/pagodaCorpseServitude",
 		"patches" : [],
 		"priority" : 1000,
 		"schema" : {

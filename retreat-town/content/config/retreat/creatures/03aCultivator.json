@@ -50,7 +50,7 @@
 		"speed" : 6,
 		"abilities" : {
 			"swordSupport" : {
-				"type" : "COMBAT_EVENT_TRIGGER",
+				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "swordSupport",
 				"icon" : "bonuses/pagodaSwordSupport.png",
 				"val" : 1

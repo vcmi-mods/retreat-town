@@ -1,7 +1,7 @@
 {
 	"swordSupport" : {
-		"implements" : "combatEvent",
-		"script" : "combat/pagodaSwordSupport",
+		"implements" : "battleEvent",
+		"script" : "battleEvent/pagodaSwordSupport",
 		"patches" : [],
 		"priority" : 900,
 		"schema" : {

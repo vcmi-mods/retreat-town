@@ -87,7 +87,7 @@
 				"valueType" : "AT_MOST"
 			},
 			"dragonVitality" : {
-				"type" : "COMBAT_EVENT_TRIGGER",
+				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "dragonVitality",
 				"val" : 1,
 				"icon" : "bonuses/pagodaDragonVitality.png"

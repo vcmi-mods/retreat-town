@@ -1,7 +1,7 @@
 {
 	"swordWind" : {
-		"implements" : "combatEvent",
-		"script" : "combat/pagodaSwordWind",
+		"implements" : "battleEvent",
+		"script" : "battleEvent/pagodaSwordWind",
 		"patches" : [],
 		"priority" : 10,
 		"schema" : {

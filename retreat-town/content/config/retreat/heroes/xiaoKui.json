@@ -95,7 +95,7 @@
 					]
 				},
 				"fiveGhosts" : {
-					"type" : "COMBAT_EVENT_TRIGGER",
+					"type" : "BATTLE_EVENT_TRIGGER",
 					"subtype" : "fiveGhosts",
 					"val" : 1,
 					"updater" : "TIMES_HERO_LEVEL",

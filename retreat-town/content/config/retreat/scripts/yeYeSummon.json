@@ -1,7 +1,7 @@
 {
 	"yeYeSummon" : {
-		"implements" : "combatEvent",
-		"script" : "combat/pagodaYeYeSummon",
+		"implements" : "battleEvent",
+		"script" : "battleEvent/pagodaYeYeSummon",
 		"patches" : [],
 		"priority" : 10,
 		"schema" : {

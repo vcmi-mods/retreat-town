@@ -48,7 +48,7 @@
 			"creature" : "amCultivator",
 			"bonuses" : {
 				"swordWind" : {
-					"type" : "COMBAT_EVENT_TRIGGER",
+					"type" : "BATTLE_EVENT_TRIGGER",
 					"subtype" : "swordWind",
 					"val" : 1,
 					"hidden" : true

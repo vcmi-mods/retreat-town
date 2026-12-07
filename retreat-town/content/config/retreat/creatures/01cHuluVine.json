@@ -48,7 +48,7 @@
 		"speed" : 6,
 		"abilities" : {
 			"sevenSeedsBlessing" : {
-				"type" : "COMBAT_EVENT_TRIGGER",
+				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "sevenSeedsBlessing",
 				"icon" : "bonuses/pagodaSevenSeeds.png",
 				"val" : 1

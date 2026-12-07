@@ -1,7 +1,7 @@
 {
 	"dhutaFormation" : {
-		"implements" : "combatEvent",
-		"script" : "combat/pagodaDhutaFormation",
+		"implements" : "battleEvent",
+		"script" : "battleEvent/pagodaDhutaFormation",
 		"patches" : [],
 		"priority" : 1,
 		"schema" : {
@@ -12,8 +12,8 @@
 		"description" : "{Eighteen Bronze Men}\nMultiples of 18: absorbs\none qualifying hit\nper round."
 	},
 	"vajraFormation" : {
-		"implements" : "combatEvent",
-		"script" : "combat/pagodaDhutaFormation",
+		"implements" : "battleEvent",
+		"script" : "battleEvent/pagodaDhutaFormation",
 		"patches" : [],
 		"priority" : 1,
 		"schema" : {
@@ -44,7 +44,7 @@
 	"core:fireShield" : {
 		"patches" : {
 			"appendItems" : [
-				"combat/pagodaDhutaFireShield"
+				"battleEvent/pagodaDhutaFireShield"
 			]
 		}
 	}

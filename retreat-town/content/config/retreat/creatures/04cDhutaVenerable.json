@@ -80,13 +80,13 @@
 				"type" : "NO_MELEE_PENALTY"
 			},
 			"formation" : {
-				"type" : "COMBAT_EVENT_TRIGGER",
+				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "vajraFormation",
 				"icon" : "bonuses/pagodaVajraFormation.png",
 				"val" : 1
 			},
 			"buddhaEnlightenment" : {
-				"type" : "COMBAT_EVENT_TRIGGER",
+				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "buddhaEnlightenment",
 				"val" : 1,
 				"icon" : "bonuses/pagodaBuddhaEnlightenment.png"
