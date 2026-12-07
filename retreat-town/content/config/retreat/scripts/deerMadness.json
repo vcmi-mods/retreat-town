@@ -1,7 +1,7 @@
 {
 	"deerMadness" : {
-		"implements" : "combatEvent",
-		"script" : "combat/pagodaDeerMadness",
+		"implements" : "battleEvent",
+		"script" : "battleEvent/pagodaDeerMadness",
 		"patches" : [],
 		"priority" : 100,
 		"schema" : {

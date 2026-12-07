@@ -1,7 +1,7 @@
 {
 	"dragonVitality" : {
-		"implements" : "combatEvent",
-		"script" : "combat/pagodaDragonVitality",
+		"implements" : "battleEvent",
+		"script" : "battleEvent/pagodaDragonVitality",
 		"patches" : [],
 		"priority" : 100,
 		"schema" : {

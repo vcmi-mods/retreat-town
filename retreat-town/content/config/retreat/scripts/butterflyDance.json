@@ -1,7 +1,7 @@
 {
 	"butterflyDance" : {
-		"implements" : "combatEvent",
-		"script" : "combat/pagodaButterflyDance",
+		"implements" : "battleEvent",
+		"script" : "battleEvent/pagodaButterflyDance",
 		"patches" : [],
 		"priority" : 1000,
 		"schema" : {

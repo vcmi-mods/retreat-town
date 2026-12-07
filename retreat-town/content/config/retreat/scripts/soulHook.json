@@ -1,7 +1,7 @@
 {
 	"soulHook" : {
-		"implements" : "combatEvent",
-		"script" : "combat/pagodaSoulHook",
+		"implements" : "battleEvent",
+		"script" : "battleEvent/pagodaSoulHook",
 		"patches" : [],
 		"priority" : 0,
 		"schema" : {

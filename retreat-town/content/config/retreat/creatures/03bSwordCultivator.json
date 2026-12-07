@@ -86,7 +86,7 @@
 				"type" : "NO_MELEE_PENALTY"
 			},
 			"swordDash" : {
-				"type" : "COMBAT_EVENT_TRIGGER",
+				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "swordDash",
 				"icon" : "bonuses/pagodaSwordDash.png",
 				"val" : 1

@@ -1,7 +1,7 @@
 {
 	"engineerRepair" : {
-		"implements" : "combatEvent",
-		"script" : "combat/pagodaEngineerRepair",
+		"implements" : "battleEvent",
+		"script" : "battleEvent/pagodaEngineerRepair",
 		"patches" : [],
 		"priority" : 100,
 		"schema" : {

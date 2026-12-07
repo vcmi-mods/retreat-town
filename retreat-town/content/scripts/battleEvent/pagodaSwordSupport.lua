@@ -1,4 +1,4 @@
-local Base = require('combat/combatScript')
+local Base = require('battleEvent/battleEvent')
 local Calc = require('damage/damageCalculator')
 local Script=setmetatable({}, {__index=Base})
 Script.__index=Script

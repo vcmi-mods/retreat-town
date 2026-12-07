@@ -1,7 +1,7 @@
 {
 	"buddhaEnlightenment" : {
-		"implements" : "combatEvent",
-		"script" : "combat/pagodaBuddhaEnlightenment",
+		"implements" : "battleEvent",
+		"script" : "battleEvent/pagodaBuddhaEnlightenment",
 		"patches" : [],
 		"priority" : 10,
 		"schema" : {

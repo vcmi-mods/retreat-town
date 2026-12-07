@@ -77,13 +77,13 @@
 		"speed" : 8,
 		"abilities" : {
 			"madness" : {
-				"type" : "COMBAT_EVENT_TRIGGER",
+				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "deerMadness",
 				"val" : 1,
 				"icon" : "bonuses/pagodaDeerMadness.png"
 			},
 			"purifyingSacrifice" : {
-				"type" : "COMBAT_EVENT_TRIGGER",
+				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "deerSacrifice",
 				"val" : 1,
 				"icon" : "bonuses/pagodaDeerSacrifice.png"

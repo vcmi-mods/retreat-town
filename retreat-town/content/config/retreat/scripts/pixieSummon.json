@@ -1,7 +1,7 @@
 {
 	"huluPixieSummon" : {
-		"implements" : "combatEvent",
-		"script" : "combat/pagodaPixieSummon",
+		"implements" : "battleEvent",
+		"script" : "battleEvent/pagodaPixieSummon",
 		"patches" : [],
 		"priority" : 100,
 		"stringRegistrations" : [

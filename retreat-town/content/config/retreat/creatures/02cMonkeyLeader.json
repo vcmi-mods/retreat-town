@@ -46,13 +46,13 @@
 		"speed" : 7,
 		"abilities" : {
 			"monkeyResurrection" : {
-				"type" : "COMBAT_EVENT_TRIGGER",
+				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "monkeyResurrection",
 				"icon" : "bonuses/pagodaMonkeyResurrection.png",
 				"val" : 1
 			},
 			"monkeyNumericalSuperiority" : {
-				"type" : "COMBAT_EVENT_TRIGGER",
+				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "monkeyNumericalSuperiority",
 				"icon" : "bonuses/pagodaMonkeySuperiority.png",
 				"val" : 1

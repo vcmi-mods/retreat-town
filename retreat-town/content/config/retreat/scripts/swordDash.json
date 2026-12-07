@@ -1,7 +1,7 @@
 {
 	"swordDash" : {
-		"implements" : "combatEvent",
-		"script" : "combat/pagodaSwordDash",
+		"implements" : "battleEvent",
+		"script" : "battleEvent/pagodaSwordDash",
 		"patches" : [],
 		"priority" : 0,
 		"schema" : {

@@ -1,7 +1,7 @@
 {
 	"deerSacrifice" : {
-		"implements" : "combatEvent",
-		"script" : "combat/pagodaDeerSacrifice",
+		"implements" : "battleEvent",
+		"script" : "battleEvent/pagodaDeerSacrifice",
 		"patches" : [],
 		"priority" : 100,
 		"schema" : {

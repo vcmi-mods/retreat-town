@@ -80,7 +80,7 @@
 				"type" : "NO_DISTANCE_PENALTY"
 			},
 			"soulHook" : {
-				"type" : "COMBAT_EVENT_TRIGGER",
+				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "soulHook",
 				"icon" : "bonuses/pagodaSoulHook.png",
 				"val" : 1

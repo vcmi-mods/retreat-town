@@ -261,7 +261,7 @@
 			},
 			{
 				"bonus" : {
-					"type" : "COMBAT_EVENT_TRIGGER",
+					"type" : "BATTLE_EVENT_TRIGGER",
 					"subtype" : "huluPixieSummon",
 					"icon" : "bonuses/pagodaPixieSummon.png",
 					"addInfo" : {
@@ -417,7 +417,7 @@
 			},
 			{
 				"bonus" : {
-					"type" : "COMBAT_EVENT_TRIGGER",
+					"type" : "BATTLE_EVENT_TRIGGER",
 					"subtype" : "huluPixieSummon",
 					"icon" : "bonuses/pagodaPixieSummon.png",
 					"addInfo" : {
@@ -699,7 +699,7 @@
 			},
 			{
 				"bonus" : {
-					"type" : "COMBAT_EVENT_TRIGGER",
+					"type" : "BATTLE_EVENT_TRIGGER",
 					"subtype" : "monkeyDeflect",
 					"icon" : "bonuses/pagodaMonkeyDeflect.png"
 				},
@@ -829,7 +829,7 @@
 			},
 			{
 				"bonus" : {
-					"type" : "COMBAT_EVENT_TRIGGER",
+					"type" : "BATTLE_EVENT_TRIGGER",
 					"subtype" : "monkeyDeflect",
 					"icon" : "bonuses/pagodaMonkeyDeflect.png"
 				},
@@ -3254,7 +3254,7 @@
 			},
 			{
 				"bonus" : {
-					"type" : "COMBAT_EVENT_TRIGGER",
+					"type" : "BATTLE_EVENT_TRIGGER",
 					"subtype" : "monkeyDeflect",
 					"icon" : "bonuses/pagodaMonkeyDeflect.png"
 				},

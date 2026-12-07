@@ -50,7 +50,7 @@
 		"specialty" : {
 			"bonuses" : {
 				"corpseServitude" : {
-					"type" : "COMBAT_EVENT_TRIGGER",
+					"type" : "BATTLE_EVENT_TRIGGER",
 					"subtype" : "corpseServitude",
 					"val" : 1,
 					"updater" : "TIMES_HERO_LEVEL",

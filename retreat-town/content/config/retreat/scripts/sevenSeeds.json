@@ -1,7 +1,7 @@
 {
 	"sevenSeedsBlessing" : {
-		"implements" : "combatEvent",
-		"script" : "combat/pagodaSevenSeeds",
+		"implements" : "battleEvent",
+		"script" : "battleEvent/pagodaSevenSeeds",
 		"patches" : [],
 		"priority" : 0,
 		"schema" : {
