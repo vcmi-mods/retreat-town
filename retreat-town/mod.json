@@ -3,12 +3,15 @@
 	"description" : "Retreat Town ported from vcmi",
 	"author" : "XEricSin, Zeryss, acidchalk, avatar, Fabrice.",
 	"contact" : "https://vk.com/club161023181",
-	"version" : "1.0.0",
+	"version" : "1.0.1",
 	"modType" : "Town",
 	"compatibility" : {
 		"min" : "1.8.0"
 	},
 	"changelog" : {
+		"1.0.1" : [
+			"Migrate Lua scripts and bonuses to VCMI 1.8 Battle Events API."
+		],
 		"1.0.0" : [
 			"Retreat is now Pagoda town to be more in line with H3 naming convention.",
 			"Town is now more close to original Ben Yan's ERA version.",
